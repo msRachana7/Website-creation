@@ -50,24 +50,24 @@ const Services = () => {
   const selectedServiceData = services.find(service => service.name === selectedService);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-deep-indigo via-navy-blue to-deep-indigo">
+    <div className="min-h-screen bg-white">
       <Navigation />
       
       {/* Main Content */}
       <div className="pt-16 pb-8">
         {/* Top Tagline */}
-        <div className="text-center mb-6 px-6">
-          <h1 className="text-2xl md:text-3xl font-bold text-white mb-2 font-sarabun">
+        <div className="mb-6 px-6">
+          <h1 className="text-2xl md:text-3xl font-bold text-mid-purple mb-2 font-sarabun">
             Services
           </h1>
-          <p className="text-base text-white/80 max-w-2xl mx-auto font-sarabun">
+          <p className="text-base text-mid-purple/80 max-w-2xl font-sarabun">
             Comprehensive technology solutions designed to accelerate your digital transformation journey.
           </p>
         </div>
 
         {/* Two-Column Layout */}
         <div className="container mx-auto px-6 mb-12">
-          <div className="flex flex-col lg:flex-row bg-white/5 backdrop-blur-sm rounded-lg overflow-hidden shadow-brand max-w-4xl mx-auto">
+          <div className="flex flex-col lg:flex-row bg-slate-50/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-brand max-w-4xl mx-auto">
             
             {/* Left Sidebar */}
             <div className="lg:w-1/3 bg-gradient-to-b from-emerald-900 to-emerald-800 p-4">
@@ -101,17 +101,17 @@ const Services = () => {
             </div>
 
             {/* Right Panel */}
-            <div className="lg:w-2/3 p-4 lg:p-6 bg-gradient-to-br from-slate-900/90 to-slate-800/90">
+            <div className="lg:w-2/3 p-4 lg:p-6 bg-white">
               {selectedServiceData && (
                 <div className="space-y-4">
                   {/* Service Title */}
                   <div className="space-y-2">
-                    <h2 className="text-xl lg:text-2xl font-bold text-white font-sarabun">
+                    <h2 className="text-xl lg:text-2xl font-bold text-mid-purple font-sarabun">
                       {selectedServiceData.title}
                     </h2>
                     
                     {/* Service Description */}
-                    <p className="text-sm text-slate-300 leading-relaxed font-sarabun">
+                    <p className="text-sm text-mid-purple/80 leading-relaxed font-sarabun">
                       {selectedServiceData.description}
                     </p>
                   </div>
@@ -140,22 +140,22 @@ const Services = () => {
           {/* Service Capabilities Section */}
           <section className="bg-gradient-to-r from-emerald-900/20 to-emerald-800/20 py-10">
             <div className="container mx-auto px-6">
-              <h2 className="text-xl font-bold text-white mb-4 font-sarabun text-center">
+              <h2 className="text-xl font-bold text-mid-purple mb-4 font-sarabun">
                 Service Capabilities
               </h2>
-              <p className="text-slate-300 text-center max-w-2xl mx-auto font-sarabun text-sm">
+              <p className="text-mid-purple/80 max-w-2xl font-sarabun text-sm">
                 Our comprehensive service portfolio combines strategic consulting, cutting-edge technology implementation, and ongoing support to ensure sustainable digital transformation success.
               </p>
             </div>
           </section>
 
           {/* Technology Stack Section */}
-          <section className="bg-gradient-to-r from-slate-900/40 to-slate-800/40 py-10">
+          <section className="bg-gradient-to-r from-slate-50/40 to-slate-100/40 py-10">
             <div className="container mx-auto px-6">
-              <h2 className="text-xl font-bold text-white mb-4 font-sarabun text-center">
+              <h2 className="text-xl font-bold text-mid-purple mb-4 font-sarabun">
                 Technology Stack
               </h2>
-              <p className="text-slate-300 text-center max-w-2xl mx-auto font-sarabun text-sm">
+              <p className="text-mid-purple/80 max-w-2xl font-sarabun text-sm">
                 Leveraging best-in-class technologies and platforms to deliver robust, scalable solutions that meet enterprise requirements and drive business innovation.
               </p>
             </div>
@@ -164,39 +164,39 @@ const Services = () => {
           {/* Implementation Methodology Section */}
           <section className="bg-gradient-to-r from-emerald-800/20 to-emerald-700/20 py-10">
             <div className="container mx-auto px-6">
-              <h2 className="text-xl font-bold text-white mb-4 font-sarabun text-center">
+              <h2 className="text-xl font-bold text-mid-purple mb-4 font-sarabun">
                 Implementation Methodology
               </h2>
-              <p className="text-slate-300 text-center max-w-2xl mx-auto font-sarabun text-sm">
+              <p className="text-mid-purple/80 max-w-2xl font-sarabun text-sm">
                 Proven agile methodologies and best practices ensure rapid deployment, minimal disruption, and maximum value realization throughout the implementation lifecycle.
               </p>
             </div>
           </section>
 
           {/* Client Success Stories Section */}
-          <section className="bg-gradient-to-r from-slate-800/40 to-slate-900/40 py-10">
+          <section className="bg-gradient-to-r from-slate-50/40 to-slate-100/40 py-10">
             <div className="container mx-auto px-6">
-              <h2 className="text-xl font-bold text-white mb-4 font-sarabun text-center">
+              <h2 className="text-xl font-bold text-mid-purple mb-4 font-sarabun">
                 Client Success Stories
               </h2>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
-                  <p className="text-slate-300 italic mb-3 font-sarabun text-sm">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl">
+                <div className="bg-white/80 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
+                  <p className="text-mid-purple/80 italic mb-3 font-sarabun text-sm">
                     "The CRM implementation streamlined our sales process and increased conversion rates by 35%."
                   </p>
-                  <div className="text-emerald-400 font-semibold font-sarabun text-sm">— Enterprise Client</div>
+                  <div className="text-emerald-700 font-semibold font-sarabun text-sm">— Enterprise Client</div>
                 </div>
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
-                  <p className="text-slate-300 italic mb-3 font-sarabun text-sm">
+                <div className="bg-white/80 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
+                  <p className="text-mid-purple/80 italic mb-3 font-sarabun text-sm">
                     "Their AI and data analytics solutions transformed our decision-making capabilities."
                   </p>
-                  <div className="text-emerald-400 font-semibold font-sarabun text-sm">— Technology Company</div>
+                  <div className="text-emerald-700 font-semibold font-sarabun text-sm">— Technology Company</div>
                 </div>
-                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
-                  <p className="text-slate-300 italic mb-3 font-sarabun text-sm">
+                <div className="bg-white/80 backdrop-blur-sm rounded-lg p-4 border border-emerald-400/20">
+                  <p className="text-mid-purple/80 italic mb-3 font-sarabun text-sm">
                     "The digital experience platform exceeded user engagement expectations significantly."
                   </p>
-                  <div className="text-emerald-400 font-semibold font-sarabun text-sm">— Retail Organization</div>
+                  <div className="text-emerald-700 font-semibold font-sarabun text-sm">— Retail Organization</div>
                 </div>
               </div>
             </div>
@@ -205,13 +205,13 @@ const Services = () => {
           {/* Resources & Documentation Section */}
           <section className="bg-gradient-to-r from-emerald-700/20 to-emerald-900/20 py-10">
             <div className="container mx-auto px-6">
-              <h2 className="text-xl font-bold text-white mb-4 font-sarabun text-center">
+              <h2 className="text-xl font-bold text-mid-purple mb-4 font-sarabun">
                 Resources & Documentation
               </h2>
-              <p className="text-slate-300 text-center max-w-2xl mx-auto mb-6 font-sarabun text-sm">
+              <p className="text-mid-purple/80 max-w-2xl mb-6 font-sarabun text-sm">
                 Access comprehensive documentation, best practices, and technical resources to maximize the value of our service offerings.
               </p>
-              <div className="flex justify-center">
+              <div>
                 <Button 
                   variant="outline" 
                   className="bg-transparent border-2 border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-emerald-900 transition-all duration-300 font-sarabun font-semibold text-sm"
