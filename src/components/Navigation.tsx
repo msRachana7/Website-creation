@@ -9,14 +9,36 @@ const Navigation = () => {
     { 
       name: 'Industries', 
       href: '/industries',
-      dropdown: ['Financial Services', 'Healthcare', 'Automotive', 'Technology']
+      dropdown: [
+        'Telecommunications',
+        'Public Sector',
+        'Financial Services',
+        'Manufacturing',
+        'Retail & Commerce',
+        'Pharmaceuticals & Life Sciences',
+        'Engineering',
+        'Services'
+      ]
     },
     { 
       name: 'Services', 
       href: '/services',
-      dropdown: ['Strategy & Advisory', 'Delivery Services', 'Managed Services', 'Product Development']
+      dropdown: [
+        'Strategy & Advisory',
+        'CRM Applications',
+        'Data, DevOps & AI',
+        'Enterprise Integration',
+        'Digital Experience',
+        'Marketing',
+        'Managed Services',
+        'Product Development'
+      ]
     },
-    { name: 'Labs & Incubation', href: '/labs' },
+    { 
+      name: 'Labs & Incubation', 
+      href: '/labs',
+      dropdown: ['CRM labs', 'Data labs']
+    },
     { name: 'Blog', href: '/blog' },
     { name: 'About Us', href: '/about' },
   ];

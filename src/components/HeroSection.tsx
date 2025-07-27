@@ -44,18 +44,15 @@ const HeroSection = () => {
       {/* Content Overlay */}
       <div className="relative z-10 container mx-auto px-6 text-center text-white">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight font-sarabun">
-            {cmsContent.hero.title.part1} <span className="text-golden-yellow">{cmsContent.hero.title.advisors}</span>,{' '}
-            <span className="text-bright-purple">{cmsContent.hero.title.architects}</span>,{' '}
-            <span className="text-golden-yellow">{cmsContent.hero.title.implementors}</span> and{' '}
-            <span className="text-bright-purple">{cmsContent.hero.title.problemSolvers}</span>
+          <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-8 leading-tight font-sarabun">
+            {cmsContent.hero.title.part1} <span className="text-golden-yellow">{cmsContent.hero.title.advisors}</span> to Business Outcomes!
           </h1>
           
           <div className="text-lg md:text-xl lg:text-2xl leading-relaxed mb-12 max-w-3xl mx-auto font-sarabun">
             <p className="mb-6">
               {cmsContent.hero.subtitle}
             </p>
-            <p className="text-golden-yellow font-semibold">
+            <p className="text-golden-yellow font-medium text-base md:text-lg lg:text-xl">
               {cmsContent.hero.highlight}
             </p>
           </div>
