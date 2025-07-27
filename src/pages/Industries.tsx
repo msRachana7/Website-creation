@@ -74,26 +74,26 @@ const Industries = () => {
       <Navigation />
       
       {/* Main Content */}
-      <div className="pt-20 pb-12">
+      <div className="pt-16 pb-8">
         {/* Top Tagline */}
-        <div className="text-center mb-12 px-6">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 font-sarabun">
+        <div className="text-center mb-8 px-6">
+          <h1 className="text-3xl md:text-4xl font-bold text-white mb-3 font-sarabun">
             Industries
           </h1>
-          <p className="text-xl text-white/80 max-w-4xl mx-auto font-sarabun">
+          <p className="text-lg text-white/80 max-w-3xl mx-auto font-sarabun">
             Trusted partners that drive real adoption and value for financial institutions.
           </p>
         </div>
 
         {/* Two-Column Layout */}
-        <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden shadow-brand">
+        <div className="container mx-auto px-6 mb-16">
+          <div className="flex flex-col lg:flex-row bg-white/5 backdrop-blur-sm rounded-xl overflow-hidden shadow-brand max-w-5xl mx-auto">
             
             {/* Left Sidebar */}
-            <div className="lg:w-1/3 bg-gradient-to-b from-emerald-900 to-emerald-800 p-8">
-              <h2 className="text-2xl font-bold text-white mb-8 font-sarabun">Industry Expertise</h2>
+            <div className="lg:w-1/3 bg-gradient-to-b from-emerald-900 to-emerald-800 p-6">
+              <h2 className="text-xl font-bold text-white mb-6 font-sarabun">Industry Expertise</h2>
               
-              <nav className="space-y-2">
+              <nav className="space-y-1">
                 {industries.map((industry) => {
                   const IconComponent = industry.icon;
                   const isActive = selectedIndustry === industry.name;
@@ -102,14 +102,14 @@ const Industries = () => {
                     <button
                       key={industry.name}
                       onClick={() => setSelectedIndustry(industry.name)}
-                      className={`w-full flex items-center gap-4 p-4 rounded-lg transition-all duration-300 text-left font-sarabun ${
+                      className={`w-full flex items-center gap-3 p-3 rounded-lg transition-all duration-300 text-left font-sarabun text-sm ${
                         isActive 
                           ? 'bg-emerald-700/50 text-white shadow-lg' 
                           : 'text-emerald-100 hover:bg-emerald-800/30 hover:text-white'
                       }`}
                     >
                       <IconComponent 
-                        className={`w-5 h-5 flex-shrink-0 ${
+                        className={`w-4 h-4 flex-shrink-0 ${
                           isActive ? 'text-emerald-200' : 'text-emerald-300'
                         }`} 
                       />
@@ -121,30 +121,30 @@ const Industries = () => {
             </div>
 
             {/* Right Panel */}
-            <div className="lg:w-2/3 p-8 lg:p-12 bg-gradient-to-br from-slate-900/90 to-slate-800/90">
+            <div className="lg:w-2/3 p-6 lg:p-8 bg-gradient-to-br from-slate-900/90 to-slate-800/90">
               {selectedIndustryData && (
-                <div className="space-y-8">
+                <div className="space-y-6">
                   {/* Industry Title */}
-                  <div className="space-y-4">
-                    <h2 className="text-4xl lg:text-5xl font-bold text-white font-sarabun">
+                  <div className="space-y-3">
+                    <h2 className="text-2xl lg:text-3xl font-bold text-white font-sarabun">
                       {selectedIndustryData.title}
                     </h2>
                     
                     {/* Industry Description */}
-                    <p className="text-lg text-slate-300 leading-relaxed font-sarabun max-w-3xl">
+                    <p className="text-base text-slate-300 leading-relaxed font-sarabun">
                       {selectedIndustryData.description}
                     </p>
                   </div>
 
                   {/* Learn More Button */}
-                  <div className="pt-6">
+                  <div className="pt-4">
                     <Button 
                       variant="outline" 
-                      size="lg"
-                      className="group bg-transparent border-2 border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-emerald-900 transition-all duration-300 font-sarabun font-semibold px-8 py-3"
+                      size="default"
+                      className="group bg-transparent border-2 border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-emerald-900 transition-all duration-300 font-sarabun font-semibold px-6 py-2"
                     >
                       LEARN MORE
-                      <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                      <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
                     </Button>
                   </div>
                 </div>
@@ -152,6 +152,96 @@ const Industries = () => {
             </div>
 
           </div>
+        </div>
+
+        {/* Additional Sections */}
+        <div className="space-y-16">
+          
+          {/* Industry List Section */}
+          <section className="bg-gradient-to-r from-emerald-900/20 to-emerald-800/20 py-12">
+            <div className="container mx-auto px-6">
+              <h2 className="text-2xl font-bold text-white mb-6 font-sarabun text-center">
+                Industry List
+              </h2>
+              <p className="text-slate-300 text-center max-w-3xl mx-auto font-sarabun">
+                We serve diverse industries with specialized solutions tailored to meet unique sector challenges and regulatory requirements. Our comprehensive expertise spans across traditional and emerging markets.
+              </p>
+            </div>
+          </section>
+
+          {/* Technology Partners Section */}
+          <section className="bg-gradient-to-r from-slate-900/40 to-slate-800/40 py-12">
+            <div className="container mx-auto px-6">
+              <h2 className="text-2xl font-bold text-white mb-6 font-sarabun text-center">
+                Technology Partners
+              </h2>
+              <p className="text-slate-300 text-center max-w-3xl mx-auto font-sarabun">
+                Strategic alliances with leading technology providers enable us to deliver cutting-edge solutions and maintain our position at the forefront of digital innovation.
+              </p>
+            </div>
+          </section>
+
+          {/* Industry Partners Section */}
+          <section className="bg-gradient-to-r from-emerald-800/20 to-emerald-700/20 py-12">
+            <div className="container mx-auto px-6">
+              <h2 className="text-2xl font-bold text-white mb-6 font-sarabun text-center">
+                Industry Partners
+              </h2>
+              <p className="text-slate-300 text-center max-w-3xl mx-auto font-sarabun">
+                Collaborative partnerships with industry leaders and domain experts help us deliver specialized knowledge and proven methodologies to accelerate client success.
+              </p>
+            </div>
+          </section>
+
+          {/* Customer Snippets Section */}
+          <section className="bg-gradient-to-r from-slate-800/40 to-slate-900/40 py-12">
+            <div className="container mx-auto px-6">
+              <h2 className="text-2xl font-bold text-white mb-6 font-sarabun text-center">
+                Customer Snippets
+              </h2>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 border border-emerald-400/20">
+                  <p className="text-slate-300 italic mb-4 font-sarabun">
+                    "The digital transformation project exceeded our expectations and delivered measurable ROI within the first quarter."
+                  </p>
+                  <div className="text-emerald-400 font-semibold font-sarabun">— Financial Services Client</div>
+                </div>
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 border border-emerald-400/20">
+                  <p className="text-slate-300 italic mb-4 font-sarabun">
+                    "Their expertise in regulatory compliance saved us months of development time and potential compliance issues."
+                  </p>
+                  <div className="text-emerald-400 font-semibold font-sarabun">— Healthcare Organization</div>
+                </div>
+                <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 border border-emerald-400/20">
+                  <p className="text-slate-300 italic mb-4 font-sarabun">
+                    "The managed services approach allowed us to focus on core business while ensuring optimal system performance."
+                  </p>
+                  <div className="text-emerald-400 font-semibold font-sarabun">— Manufacturing Company</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Thought Leadership Section */}
+          <section className="bg-gradient-to-r from-emerald-700/20 to-emerald-900/20 py-12">
+            <div className="container mx-auto px-6">
+              <h2 className="text-2xl font-bold text-white mb-6 font-sarabun text-center">
+                Thought Leadership / Blogs
+              </h2>
+              <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8 font-sarabun">
+                Stay informed with our latest insights, industry trends, and expert perspectives on digital transformation and technology innovation.
+              </p>
+              <div className="flex justify-center">
+                <Button 
+                  variant="outline" 
+                  className="bg-transparent border-2 border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-emerald-900 transition-all duration-300 font-sarabun font-semibold"
+                >
+                  View All Articles
+                </Button>
+              </div>
+            </div>
+          </section>
+
         </div>
       </div>
     </div>
