@@ -1,3 +1,5 @@
+import { cmsContent } from '@/lib/cms';
+
 const TaglineSection = () => {
   const values = [
     {
@@ -23,8 +25,8 @@ const TaglineSection = () => {
       <div className="container mx-auto px-6">
         {/* Main Tagline */}
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-bold text-white mb-8">
-            Amplify your outcomes
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 font-sarabun">
+            {cmsContent.tagline.text}
           </h2>
         </div>
 
@@ -35,10 +37,10 @@ const TaglineSection = () => {
               key={index}
               className="text-center group hover:transform hover:scale-105 transition-all duration-300"
             >
-              <h3 className="text-xl font-bold text-white mb-4 group-hover:text-golden-yellow transition-colors duration-300">
+              <h3 className="text-lg md:text-xl font-bold text-white mb-4 group-hover:text-golden-yellow transition-colors duration-300 font-sarabun">
                 {value.title}
               </h3>
-              <p className="text-white/90 leading-relaxed">
+              <p className="text-sm md:text-base text-white/90 leading-relaxed font-sarabun">
                 {value.description}
               </p>
             </div>

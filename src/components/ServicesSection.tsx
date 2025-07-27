@@ -1,66 +1,78 @@
 import { ArrowRight, CheckCircle } from 'lucide-react';
+import { cmsContent } from '@/lib/cms';
+import serviceStrategy from '@/assets/service-strategy.jpg';
+import serviceDelivery from '@/assets/service-delivery.jpg';
+import serviceManaged from '@/assets/service-managed.jpg';
+import serviceProduct from '@/assets/service-product.jpg';
 
 const ServicesSection = () => {
   const serviceCards = [
     {
-      title: "Strategy & Advisory",
-      description: "Blueprint your strategic programs with our end-to-end experience",
-      features: ["Market Analysis", "Technology Selection", "Roadmap Planning"]
+      title: cmsContent.services.cards[0].title,
+      description: cmsContent.services.cards[0].description,
+      features: cmsContent.services.cards[0].features,
+      image: serviceStrategy
     },
     {
-      title: "Delivery Services", 
-      description: "Results-driven hybrid delivery model combining local and global expertise",
-      features: ["Implementation", "Integration", "Change Management"]
+      title: cmsContent.services.cards[1].title,
+      description: cmsContent.services.cards[1].description,
+      features: cmsContent.services.cards[1].features,
+      image: serviceDelivery
     },
     {
-      title: "Managed Services",
-      description: "Ongoing optimization and support for your CRM and digital investments", 
-      features: ["24/7 Support", "Performance Monitoring", "Continuous Improvement"]
+      title: cmsContent.services.cards[2].title,
+      description: cmsContent.services.cards[2].description,
+      features: cmsContent.services.cards[2].features,
+      image: serviceManaged
     },
     {
-      title: "Product Development",
-      description: "Custom solutions tailored to your unique business requirements",
-      features: ["Custom Applications", "API Development", "Data Solutions"]
+      title: cmsContent.services.cards[3].title,
+      description: cmsContent.services.cards[3].description,
+      features: cmsContent.services.cards[3].features,
+      image: serviceProduct
     }
   ];
 
-  const deliveryServices = [
-    "IMPLEMENTATION",
-    "INTEGRATION", 
-    "DATA STRATEGY",
-    "CHANGE MANAGEMENT"
-  ];
+  const deliveryServices = cmsContent.services.detailed.deliveryServices;
 
   return (
     <section className="py-20 bg-muted/30">
       <div className="container mx-auto px-6">
         {/* Service Cards Grid */}
         <div className="mb-20">
-          <h2 className="text-4xl md:text-5xl font-bold text-center text-foreground mb-16">
-            Explore What We Do
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-center text-foreground mb-16 font-sarabun">
+            {cmsContent.services.title}
           </h2>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {serviceCards.map((service, index) => (
               <div 
                 key={index}
-                className="group bg-card rounded-xl p-8 shadow-lg hover:shadow-brand transition-all duration-300 hover:-translate-y-2 border border-border"
+                className="group bg-card rounded-xl p-6 shadow-lg hover:shadow-brand transition-all duration-300 hover:-translate-y-2 border border-border"
               >
-                <div className="h-48 bg-gradient-primary rounded-lg mb-6 flex items-center justify-center">
-                  <span className="text-white text-lg font-semibold">
-                    {service.title}
-                  </span>
+                <div className="h-48 rounded-lg mb-6 overflow-hidden relative">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-primary opacity-80 group-hover:opacity-70 transition-opacity duration-300" />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="text-white text-lg font-semibold text-center px-4 font-sarabun">
+                      {service.title}
+                    </span>
+                  </div>
                 </div>
-                <h3 className="text-xl font-bold text-card-foreground mb-4">
+                <h3 className="text-lg font-bold text-card-foreground mb-3 font-sarabun">
                   {service.title}
                 </h3>
-                <p className="text-muted-foreground mb-6 leading-relaxed">
+                <p className="text-sm text-muted-foreground mb-4 leading-relaxed font-sarabun">
                   {service.description}
                 </p>
                 <ul className="space-y-2">
                   {service.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 flex-shrink-0" />
+                    <li key={idx} className="flex items-center text-xs text-muted-foreground font-sarabun">
+                      <CheckCircle className="w-3 h-3 text-accent mr-2 flex-shrink-0" />
                       {feature}
                     </li>
                   ))}
@@ -74,14 +86,11 @@ const ServicesSection = () => {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div>
-            <h3 className="text-3xl font-bold text-foreground mb-8 leading-tight">
-              Leverage our <span className="text-accent">END to END</span> experience gained across the years 
-              delivering many complex programs across the clouds to blueprint your strategic programs
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6 leading-tight font-sarabun">
+              {cmsContent.services.detailed.title}
             </h3>
-            <p className="text-xl text-muted-foreground mb-8">
-              Right from <span className="text-accent font-semibold">'what to do'</span>, 
-              <span className="text-accent font-semibold"> 'when to do'</span> and 
-              <span className="text-accent font-semibold"> 'how to do'</span>
+            <p className="text-lg md:text-xl text-muted-foreground mb-8 font-sarabun">
+              {cmsContent.services.detailed.subtitle}
             </p>
           </div>
 
@@ -90,14 +99,14 @@ const ServicesSection = () => {
             <div className="grid md:grid-cols-2 gap-8">
               {/* Left Side of Card */}
               <div>
-                <h4 className="text-2xl font-bold text-accent mb-6">
-                  DELIVERY SERVICES
+                <h4 className="text-xl font-bold text-accent mb-6 font-sarabun">
+                  {cmsContent.services.detailed.deliveryTitle}
                 </h4>
-                <ul className="space-y-4">
+                <ul className="space-y-3">
                   {deliveryServices.map((service, index) => (
-                    <li key={index} className="flex items-center text-card-foreground">
+                    <li key={index} className="flex items-center text-card-foreground font-sarabun">
                       <ArrowRight className="w-4 h-4 text-accent mr-3 flex-shrink-0" />
-                      <span className="font-medium">{service}</span>
+                      <span className="font-medium text-sm">{service}</span>
                     </li>
                   ))}
                 </ul>
@@ -106,23 +115,24 @@ const ServicesSection = () => {
               {/* Right Side of Card */}
               <div>
                 <div className="text-center mb-6">
-                  <div className="flex items-center justify-center space-x-2 text-sm font-bold text-accent mb-4">
-                    <span>ESTABLISH</span>
-                    <ArrowRight className="w-4 h-4" />
-                    <span>MOBILISE</span>
-                    <ArrowRight className="w-4 h-4" />
-                    <span>OPTIMISE</span>
+                  <div className="flex items-center justify-center space-x-2 text-xs font-bold text-accent mb-4 font-sarabun">
+                    {cmsContent.services.detailed.process.map((step, index) => (
+                      <div key={index} className="flex items-center">
+                        <span>{step}</span>
+                        {index < cmsContent.services.detailed.process.length - 1 && (
+                          <ArrowRight className="w-3 h-3 mx-2" />
+                        )}
+                      </div>
+                    ))}
                   </div>
                 </div>
                 
-                <div className="space-y-4 text-sm text-card-foreground leading-relaxed">
+                <div className="space-y-3 text-xs text-card-foreground leading-relaxed font-sarabun">
                   <p>
-                    Realise customer experience vision with a results-driven, hybrid Salesforce 
-                    delivery model that combines local expertise with global development capacities.
+                    {cmsContent.services.detailed.description1}
                   </p>
                   <p>
-                    Integrate your Salesforce-based systems with customer-facing and back-office 
-                    systems to deliver superior customer experience across all channels.
+                    {cmsContent.services.detailed.description2}
                   </p>
                 </div>
               </div>

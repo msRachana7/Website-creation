@@ -1,4 +1,5 @@
 import teamCollaboration from '@/assets/team-collaboration.jpg';
+import { cmsContent } from '@/lib/cms';
 
 const TeamSection = () => {
   return (
@@ -19,31 +20,22 @@ const TeamSection = () => {
 
           {/* Content */}
           <div className="lg:w-1/2">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-              Creative, Advisory & 
-              <span className="text-accent"> Collaborative</span>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-8 font-sarabun">
+              {cmsContent.team.title}
             </h2>
-            <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
+            <div className="space-y-6 text-base md:text-lg text-muted-foreground leading-relaxed font-sarabun">
               <p>
-                Our team brings together diverse expertise in strategy, technology, and innovation 
-                to drive meaningful transformation for your business.
+                {cmsContent.team.description1}
               </p>
               <p>
-                We believe in the power of collaboration, combining our deep industry knowledge 
-                with your unique business context to create solutions that truly amplify outcomes.
+                {cmsContent.team.description2}
               </p>
-              <div className="flex items-center space-x-4 pt-6">
-                <div className="w-2 h-2 bg-accent rounded-full" />
-                <span className="text-accent font-semibold">Innovation-Driven</span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <div className="w-2 h-2 bg-accent rounded-full" />
-                <span className="text-accent font-semibold">Results-Focused</span>
-              </div>
-              <div className="flex items-center space-x-4">
-                <div className="w-2 h-2 bg-accent rounded-full" />
-                <span className="text-accent font-semibold">Client-Centric</span>
-              </div>
+              {cmsContent.team.features.map((feature, index) => (
+                <div key={index} className="flex items-center space-x-4 pt-2">
+                  <div className="w-2 h-2 bg-accent rounded-full" />
+                  <span className="text-accent font-semibold">{feature}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
