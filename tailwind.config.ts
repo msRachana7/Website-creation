@@ -26,12 +26,13 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				
 				/* Alphaleo Brand Colors */
-				'deep-indigo': 'hsl(var(--deep-indigo))',
-				'navy-blue': 'hsl(var(--navy-blue))',
-				'mid-purple': 'hsl(var(--mid-purple))',
-				'bright-purple': 'hsl(var(--bright-purple))',
+				'soft-lavender': 'hsl(var(--soft-lavender))',
+				'medium-purple': 'hsl(var(--medium-purple))',
+				'warm-purple': 'hsl(var(--warm-purple))',
+				'deep-purple': 'hsl(var(--deep-purple))',
+				'accent-purple': 'hsl(var(--accent-purple))',
 				'golden-yellow': 'hsl(var(--golden-yellow))',
-				'brand-black': 'hsl(var(--black))',
+				'charcoal': 'hsl(var(--charcoal))',
 				
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
@@ -80,6 +81,10 @@ export default {
 			boxShadow: {
 				'brand': 'var(--shadow-brand)',
 				'accent': 'var(--shadow-accent)',
+				'soft': 'var(--shadow-soft)',
+			},
+			fontFamily: {
+				'sarabun': ['Sarabun', 'sans-serif'],
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

@@ -8,51 +8,53 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Alphaleo Brand Colors */
-    --deep-indigo: 258 85% 18%;     /* #10054C */
-    --navy-blue: 252 71% 20%;       /* #17105B */
-    --mid-purple: 254 54% 44%;      /* #5634B3 */
-    --bright-purple: 253 81% 60%;   /* #7245EF */
+    /* Alphaleo Brand Colors - Lighter, Softer Purple Palette */
+    --soft-lavender: 260 35% 85%;   /* Light background purple */
+    --medium-purple: 255 45% 70%;   /* Medium purple for accents */
+    --warm-purple: 250 55% 65%;     /* Warm purple for primary */
+    --deep-purple: 255 60% 45%;     /* Deeper purple for contrast */
+    --accent-purple: 250 65% 55%;   /* Accent purple */
     --golden-yellow: 45 100% 50%;   /* #FFB600 */
-    --black: 0 0% 0%;               /* #000000 */
+    --charcoal: 220 15% 25%;        /* Soft charcoal instead of black */
     
     /* Semantic Design System */
-    --background: 0 0% 100%;
-    --foreground: 258 85% 18%;
+    --background: 0 0% 99%;
+    --foreground: 220 15% 25%;
     
     --card: 0 0% 100%;
-    --card-foreground: 258 85% 18%;
+    --card-foreground: 220 15% 25%;
     
     --popover: 0 0% 100%;
-    --popover-foreground: 258 85% 18%;
+    --popover-foreground: 220 15% 25%;
     
-    --primary: 258 85% 18%;
+    --primary: 250 55% 65%;
     --primary-foreground: 0 0% 100%;
     
-    --secondary: 252 71% 20%;
+    --secondary: 255 45% 70%;
     --secondary-foreground: 0 0% 100%;
     
-    --muted: 252 15% 95%;
-    --muted-foreground: 258 35% 45%;
+    --muted: 260 25% 96%;
+    --muted-foreground: 220 15% 55%;
     
-    --accent: 253 81% 60%;
+    --accent: 250 65% 55%;
     --accent-foreground: 0 0% 100%;
     
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
     
-    --border: 252 15% 90%;
-    --input: 252 15% 95%;
-    --ring: 253 81% 60%;
+    --border: 260 25% 88%;
+    --input: 260 25% 94%;
+    --ring: 250 65% 55%;
     
     /* Brand Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(var(--deep-indigo)), hsl(var(--navy-blue)));
-    --gradient-accent: linear-gradient(135deg, hsl(var(--mid-purple)), hsl(var(--bright-purple)));
-    --gradient-hero: linear-gradient(135deg, hsl(var(--deep-indigo) / 0.95), hsl(var(--navy-blue) / 0.9));
+    --gradient-primary: linear-gradient(135deg, hsl(var(--warm-purple)), hsl(var(--deep-purple)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--medium-purple)), hsl(var(--accent-purple)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--warm-purple) / 0.85), hsl(var(--deep-purple) / 0.75));
     
     /* Brand Shadows */
-    --shadow-brand: 0 10px 40px hsl(var(--deep-indigo) / 0.2);
-    --shadow-accent: 0 10px 30px hsl(var(--bright-purple) / 0.3);
+    --shadow-brand: 0 8px 32px hsl(var(--warm-purple) / 0.15);
+    --shadow-accent: 0 6px 24px hsl(var(--accent-purple) / 0.2);
+    --shadow-soft: 0 4px 16px hsl(var(--medium-purple) / 0.1);
     
     --radius: 0.75rem;
 
@@ -119,5 +121,6 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'Sarabun', sans-serif;
   }
 }
