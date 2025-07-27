@@ -1,25 +1,9 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { websiteContent } from '@/data/cms';
 
 const Navigation = () => {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-
-  const menuItems = [
-    { name: 'Home', href: '/' },
-    { 
-      name: 'Industries', 
-      href: '/industries',
-      dropdown: ['Financial Services', 'Healthcare', 'Automotive', 'Technology']
-    },
-    { 
-      name: 'Services', 
-      href: '/services',
-      dropdown: ['Strategy & Advisory', 'Delivery Services', 'Managed Services', 'Product Development']
-    },
-    { name: 'Labs & Incubation', href: '/labs' },
-    { name: 'Blog', href: '/blog' },
-    { name: 'About Us', href: '/about' },
-  ];
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
@@ -28,13 +12,13 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-              Alphaleo
+              {websiteContent.navigation.logo}
             </h1>
           </div>
 
           {/* Navigation Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            {menuItems.map((item) => (
+            {websiteContent.navigation.menuItems.map((item) => (
               <div
                 key={item.name}
                 className="relative"

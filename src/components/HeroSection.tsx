@@ -1,15 +1,16 @@
 import { useState, useEffect } from 'react';
-import heroCars from '@/assets/hero-cars.jpg';
-import heroBanking from '@/assets/hero-banking.jpg';
-import heroHealthcare from '@/assets/hero-healthcare.jpg';
+import { websiteContent } from '@/data/cms';
+import heroProfessionalTeam from '@/assets/hero-professional-team.jpg';
+import heroFintech from '@/assets/hero-fintech.jpg';
+import heroHealthtech from '@/assets/hero-healthtech.jpg';
 
 const HeroSection = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   
   const heroImages = [
-    { src: heroCars, alt: 'Smart Transport Solutions' },
-    { src: heroBanking, alt: 'Digital Banking Solutions' },
-    { src: heroHealthcare, alt: 'Healthcare Technology' },
+    { src: heroProfessionalTeam, alt: websiteContent.hero.images[0].alt },
+    { src: heroFintech, alt: websiteContent.hero.images[1].alt },
+    { src: heroHealthtech, alt: websiteContent.hero.images[2].alt },
   ];
 
   useEffect(() => {
@@ -43,21 +44,23 @@ const HeroSection = () => {
       {/* Content Overlay */}
       <div className="relative z-10 container mx-auto px-6 text-center text-white">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight">
-            We are <span className="text-golden-yellow">Advisors</span>,{' '}
-            <span className="text-bright-purple">Architects</span>,{' '}
-            <span className="text-golden-yellow">Implementors</span> and{' '}
-            <span className="text-bright-purple">Problem Solvers</span>
+          <h1 className="mb-8">
+            {websiteContent.hero.title.prefix}{' '}
+            {websiteContent.hero.title.highlights.map((highlight, index) => (
+              <span key={index}>
+                <span className={`text-${highlight.color}`}>{highlight.text}</span>
+                {index < websiteContent.hero.title.highlights.length - 1 ? ', ' : ''}
+                {index === websiteContent.hero.title.highlights.length - 2 ? ' and ' : ''}
+              </span>
+            ))}
           </h1>
           
-          <div className="text-xl md:text-2xl leading-relaxed mb-12 max-w-3xl mx-auto">
-            <p className="mb-6">
-              Our customers have engaged in business to technology definitions, market scan and selection, 
-              draw blueprints, create and drive transformation initiatives through to managed services 
-              for all aspects of CRM & Digital investments.
+          <div className="text-lead mb-12 max-w-3xl mx-auto space-y-6">
+            <p className="text-body">
+              {websiteContent.hero.description[0]}
             </p>
             <p className="text-golden-yellow font-semibold">
-              We put all our enterprise experience & learnings to full use and deliver exceptional business outcomes!
+              {websiteContent.hero.description[1]}
             </p>
           </div>
         </div>
