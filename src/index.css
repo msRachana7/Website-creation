@@ -16,6 +16,15 @@ All colors MUST be HSL.
     --golden-yellow: 45 100% 50%;   /* #FFB600 */
     --black: 0 0% 0%;               /* #000000 */
     
+    /* Industry Green Colors */
+    --emerald-900: 152 81% 13%;     /* #064e3b */
+    --emerald-800: 152 76% 19%;     /* #065f46 */
+    --emerald-700: 152 69% 25%;     /* #047857 */
+    --emerald-400: 152 76% 60%;     /* #34d399 */
+    --emerald-300: 152 72% 70%;     /* #6ee7b7 */
+    --emerald-200: 152 68% 80%;     /* #a7f3d0 */
+    --emerald-100: 152 64% 90%;     /* #dcfce7 */
+    
     /* Semantic Design System */
     --background: 0 0% 100%;
     --foreground: 258 85% 18%;

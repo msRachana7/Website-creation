@@ -36,6 +36,15 @@ export default {
 				'golden-yellow': 'hsl(var(--golden-yellow))',
 				'brand-black': 'hsl(var(--black))',
 				
+				/* Industry Green Colors */
+				'emerald-900': 'hsl(var(--emerald-900))',
+				'emerald-800': 'hsl(var(--emerald-800))',
+				'emerald-700': 'hsl(var(--emerald-700))',
+				'emerald-400': 'hsl(var(--emerald-400))',
+				'emerald-300': 'hsl(var(--emerald-300))',
+				'emerald-200': 'hsl(var(--emerald-200))',
+				'emerald-100': 'hsl(var(--emerald-100))',
+				
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
 					foreground: 'hsl(var(--primary-foreground))'
