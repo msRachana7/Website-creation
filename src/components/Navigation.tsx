@@ -24,14 +24,11 @@ const Navigation = () => {
       name: 'Services', 
       href: '/services',
       dropdown: [
-        'Strategy & Advisory',
         'CRM Applications',
         'Data, DevOps & AI',
         'Enterprise Integration',
         'Digital Experience',
-        'Marketing',
-        'Managed Services',
-        'Product Development'
+        'Marketing'
       ]
     },
     { 
