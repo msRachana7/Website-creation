@@ -1,6 +1,6 @@
 const Footer = () => {
   return (
-    <footer className="bg-primary text-primary-foreground py-20 font-sarabun">
+    <footer className="bg-deep-indigo text-white py-16">
       <div className="container mx-auto px-6">
         {/* AU/Global Region Section */}
         <div className="mb-12">

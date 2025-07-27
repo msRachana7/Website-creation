@@ -1,34 +1,26 @@
 import { ArrowRight, CheckCircle } from 'lucide-react';
-import iconStrategy from '@/assets/icon-strategy.jpg';
-import iconDelivery from '@/assets/icon-delivery.jpg';
-import iconManaged from '@/assets/icon-managed.jpg';
-import iconProduct from '@/assets/icon-product.jpg';
 
 const ServicesSection = () => {
   const serviceCards = [
     {
       title: "Strategy & Advisory",
       description: "Blueprint your strategic programs with our end-to-end experience",
-      features: ["Market Analysis", "Technology Selection", "Roadmap Planning"],
-      icon: iconStrategy
+      features: ["Market Analysis", "Technology Selection", "Roadmap Planning"]
     },
     {
       title: "Delivery Services", 
       description: "Results-driven hybrid delivery model combining local and global expertise",
-      features: ["Implementation", "Integration", "Change Management"],
-      icon: iconDelivery
+      features: ["Implementation", "Integration", "Change Management"]
     },
     {
       title: "Managed Services",
       description: "Ongoing optimization and support for your CRM and digital investments", 
-      features: ["24/7 Support", "Performance Monitoring", "Continuous Improvement"],
-      icon: iconManaged
+      features: ["24/7 Support", "Performance Monitoring", "Continuous Improvement"]
     },
     {
       title: "Product Development",
       description: "Custom solutions tailored to your unique business requirements",
-      features: ["Custom Applications", "API Development", "Data Solutions"],
-      icon: iconProduct
+      features: ["Custom Applications", "API Development", "Data Solutions"]
     }
   ];
 
@@ -40,41 +32,35 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-muted/20">
+    <section className="py-20 bg-muted/30">
       <div className="container mx-auto px-6">
         {/* Service Cards Grid */}
-        <div className="mb-24">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-center text-foreground mb-4 font-sarabun">
+        <div className="mb-20">
+          <h2 className="text-4xl md:text-5xl font-bold text-center text-foreground mb-16">
             Explore What We Do
           </h2>
-          <p className="text-lg md:text-xl text-muted-foreground text-center mb-20 max-w-3xl mx-auto font-sarabun font-light">
-            Comprehensive solutions designed to transform your business through strategic advisory, implementation, and ongoing support
-          </p>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {serviceCards.map((service, index) => (
               <div 
                 key={index}
-                className="group bg-card rounded-2xl p-8 shadow-soft hover:shadow-brand transition-all duration-500 hover:-translate-y-3 border border-border/50 hover:border-accent/20"
+                className="group bg-card rounded-xl p-8 shadow-lg hover:shadow-brand transition-all duration-300 hover:-translate-y-2 border border-border"
               >
-                <div className="relative h-48 rounded-xl mb-8 overflow-hidden bg-gradient-accent/10">
-                  <img
-                    src={service.icon}
-                    alt={`${service.title} icon`}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-accent/20 group-hover:bg-gradient-accent/30 transition-all duration-500" />
+                <div className="h-48 bg-gradient-primary rounded-lg mb-6 flex items-center justify-center">
+                  <span className="text-white text-lg font-semibold">
+                    {service.title}
+                  </span>
                 </div>
-                <h3 className="text-xl font-bold text-card-foreground mb-4 font-sarabun group-hover:text-accent transition-colors duration-300">
+                <h3 className="text-xl font-bold text-card-foreground mb-4">
                   {service.title}
                 </h3>
-                <p className="text-muted-foreground mb-6 leading-relaxed font-sarabun font-light">
+                <p className="text-muted-foreground mb-6 leading-relaxed">
                   {service.description}
                 </p>
-                <ul className="space-y-3">
+                <ul className="space-y-2">
                   {service.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center text-sm text-muted-foreground font-sarabun">
-                      <CheckCircle className="w-4 h-4 text-accent mr-3 flex-shrink-0" />
+                    <li key={idx} className="flex items-center text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-accent mr-2 flex-shrink-0" />
                       {feature}
                     </li>
                   ))}
@@ -85,14 +71,14 @@ const ServicesSection = () => {
         </div>
 
         {/* Detailed Services Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div>
-            <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-8 leading-tight font-sarabun">
+            <h3 className="text-3xl font-bold text-foreground mb-8 leading-tight">
               Leverage our <span className="text-accent">END to END</span> experience gained across the years 
               delivering many complex programs across the clouds to blueprint your strategic programs
             </h3>
-            <p className="text-xl text-muted-foreground mb-8 font-sarabun font-light leading-relaxed">
+            <p className="text-xl text-muted-foreground mb-8">
               Right from <span className="text-accent font-semibold">'what to do'</span>, 
               <span className="text-accent font-semibold"> 'when to do'</span> and 
               <span className="text-accent font-semibold"> 'how to do'</span>
@@ -100,18 +86,18 @@ const ServicesSection = () => {
           </div>
 
           {/* Right Card */}
-          <div className="bg-card rounded-3xl p-10 shadow-brand border border-border/50 hover:shadow-accent transition-all duration-500">
-            <div className="grid md:grid-cols-2 gap-10">
+          <div className="bg-card rounded-2xl p-8 shadow-brand border border-border">
+            <div className="grid md:grid-cols-2 gap-8">
               {/* Left Side of Card */}
               <div>
-                <h4 className="text-2xl font-bold text-accent mb-8 font-sarabun">
+                <h4 className="text-2xl font-bold text-accent mb-6">
                   DELIVERY SERVICES
                 </h4>
-                <ul className="space-y-5">
+                <ul className="space-y-4">
                   {deliveryServices.map((service, index) => (
                     <li key={index} className="flex items-center text-card-foreground">
-                      <ArrowRight className="w-5 h-5 text-accent mr-4 flex-shrink-0" />
-                      <span className="font-medium font-sarabun">{service}</span>
+                      <ArrowRight className="w-4 h-4 text-accent mr-3 flex-shrink-0" />
+                      <span className="font-medium">{service}</span>
                     </li>
                   ))}
                 </ul>
@@ -119,8 +105,8 @@ const ServicesSection = () => {
 
               {/* Right Side of Card */}
               <div>
-                <div className="text-center mb-8">
-                  <div className="flex items-center justify-center space-x-3 text-sm font-bold text-accent mb-6 font-sarabun">
+                <div className="text-center mb-6">
+                  <div className="flex items-center justify-center space-x-2 text-sm font-bold text-accent mb-4">
                     <span>ESTABLISH</span>
                     <ArrowRight className="w-4 h-4" />
                     <span>MOBILISE</span>
@@ -129,7 +115,7 @@ const ServicesSection = () => {
                   </div>
                 </div>
                 
-                <div className="space-y-5 text-sm text-card-foreground leading-relaxed font-sarabun font-light">
+                <div className="space-y-4 text-sm text-card-foreground leading-relaxed">
                   <p>
                     Realise customer experience vision with a results-driven, hybrid Salesforce 
                     delivery model that combines local expertise with global development capacities.

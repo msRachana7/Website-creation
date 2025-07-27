@@ -22,45 +22,44 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/96 backdrop-blur-md border-b border-border/50 shadow-soft">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto px-6">
-        <div className="flex items-center justify-between h-18">
+        <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-2xl md:text-3xl font-bold bg-gradient-primary bg-clip-text text-transparent font-sarabun">
+            <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
               Alphaleo
             </h1>
           </div>
 
           {/* Navigation Menu */}
-          <div className="hidden md:flex items-center space-x-10">
+          <div className="hidden md:flex items-center space-x-8">
             {menuItems.map((item) => (
               <div
                 key={item.name}
-                className="relative group"
+                className="relative"
                 onMouseEnter={() => item.dropdown && setActiveDropdown(item.name)}
                 onMouseLeave={() => setActiveDropdown(null)}
               >
                 <a
                   href={item.href}
-                  className="flex items-center text-foreground hover:text-accent transition-all duration-300 font-medium font-sarabun py-2 px-1 relative group"
+                  className="flex items-center text-foreground hover:text-accent transition-colors duration-200 font-medium"
                 >
                   {item.name}
                   {item.dropdown && (
-                    <ChevronDown className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-180" />
+                    <ChevronDown className="ml-1 h-4 w-4" />
                   )}
-                  <span className="absolute bottom-0 left-0 w-full h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span>
                 </a>
                 
                 {/* Dropdown Menu */}
                 {item.dropdown && activeDropdown === item.name && (
-                  <div className="absolute top-full left-0 mt-3 w-64 bg-popover/98 backdrop-blur-md border border-border/50 rounded-xl shadow-brand z-50 overflow-hidden animate-fade-in">
-                    <div className="py-3">
+                  <div className="absolute top-full left-0 mt-2 w-56 bg-popover border border-border rounded-lg shadow-brand z-50">
+                    <div className="py-2">
                       {item.dropdown.map((dropdownItem) => (
                         <a
                           key={dropdownItem}
                           href="#"
-                          className="block px-6 py-3 text-sm text-popover-foreground hover:bg-accent/10 hover:text-accent transition-all duration-200 font-sarabun hover:translate-x-1"
+                          className="block px-4 py-2 text-sm text-popover-foreground hover:bg-accent hover:text-accent-foreground transition-colors duration-200"
                         >
                           {dropdownItem}
                         </a>
@@ -76,7 +75,7 @@ const Navigation = () => {
           <div className="md:hidden">
             <button
               type="button"
-              className="inline-flex items-center justify-center p-3 rounded-lg text-foreground hover:text-accent hover:bg-accent/10 transition-all duration-300 hover:scale-105"
+              className="inline-flex items-center justify-center p-2 rounded-md text-foreground hover:text-accent hover:bg-accent/10 transition-colors duration-200"
             >
               <span className="sr-only">Open main menu</span>
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
