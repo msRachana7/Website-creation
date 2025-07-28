@@ -35,6 +35,7 @@ export default {
 				'bright-purple': 'hsl(var(--bright-purple))',
 				'golden-yellow': 'hsl(var(--golden-yellow))',
 				'brand-black': 'hsl(var(--black))',
+				'greyish-purple': 'hsl(var(--greyish-purple))',
 				
 				/* Industry Green Colors */
 				'emerald-900': 'hsl(var(--emerald-900))',
