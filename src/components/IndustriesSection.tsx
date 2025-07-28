@@ -1,9 +1,9 @@
 import { Building2, Globe, Zap, Users, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import industriesCollaboration from '@/assets/industries-collaboration.jpg';
+import industriesCollaboration from '@/assets/industries-collaboration-abstract.jpg';
 import industriesTechnology from '@/assets/industries-technology.jpg';
-import industriesTransformation from '@/assets/industries-transformation.jpg';
+import industriesTransformation from '@/assets/industries-transformation-abstract.jpg';
 
 const IndustriesSection = () => {
   const industries = [

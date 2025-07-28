@@ -1,8 +1,11 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { useNavigate, useLocation } from 'react-router-dom';
 
 const Navigation = () => {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const menuItems = [
     { name: 'Home', href: '/' },
@@ -34,11 +37,65 @@ const Navigation = () => {
     { 
       name: 'Labs & Incubation', 
       href: '/labs',
-      dropdown: ['CRM labs', 'Data labs']
+      dropdown: ['CRM Labs', 'Data Labs']
     },
     { name: 'Blog', href: '/blog' },
     { name: 'About Us', href: '/about' },
   ];
+
+  const handleDropdownClick = (parentItem: string, dropdownItem: string) => {
+    setActiveDropdown(null);
+    
+    if (parentItem === 'Industries') {
+      if (location.pathname !== '/industries') {
+        navigate('/industries');
+        // Wait for navigation then scroll
+        setTimeout(() => {
+          const element = document.getElementById('industry-selector');
+          if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 100);
+      } else {
+        const element = document.getElementById('industry-selector');
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    } else if (parentItem === 'Services') {
+      if (location.pathname !== '/services') {
+        navigate('/services');
+        setTimeout(() => {
+          const element = document.getElementById('service-selector');
+          if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 100);
+      } else {
+        const element = document.getElementById('service-selector');
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    } else if (parentItem === 'Labs & Incubation') {
+      if (location.pathname !== '/labs') {
+        navigate('/labs');
+        setTimeout(() => {
+          const sectionId = dropdownItem === 'CRM Labs' ? 'crm-labs' : 'data-labs';
+          const element = document.getElementById(sectionId);
+          if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 100);
+      } else {
+        const sectionId = dropdownItem === 'CRM Labs' ? 'crm-labs' : 'data-labs';
+        const element = document.getElementById(sectionId);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    }
+  };
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
@@ -75,13 +132,13 @@ const Navigation = () => {
                   <div className="absolute top-full left-0 mt-2 w-56 bg-popover border border-border rounded-lg shadow-brand z-50">
                     <div className="py-2">
                       {item.dropdown.map((dropdownItem) => (
-                        <a
+                        <button
                           key={dropdownItem}
-                          href="#"
-                          className="block px-4 py-2 text-sm text-popover-foreground hover:bg-accent hover:text-accent-foreground transition-colors duration-200"
+                          onClick={() => handleDropdownClick(item.name, dropdownItem)}
+                          className="w-full text-left block px-4 py-2 text-sm text-popover-foreground hover:bg-accent hover:text-accent-foreground transition-colors duration-200"
                         >
                           {dropdownItem}
-                        </a>
+                        </button>
                       ))}
                     </div>
                   </div>

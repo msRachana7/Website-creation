@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { cmsContent } from '@/lib/cms';
-import heroBusiness from '@/assets/hero-business.jpg';
-import heroCollaboration from '@/assets/hero-collaboration.jpg';
+import heroBusiness from '@/assets/hero-business-abstract.jpg';
+import heroCollaboration from '@/assets/hero-collaboration-abstract.jpg';
 import heroTechnology from '@/assets/hero-technology.jpg';
 
 const HeroSection = () => {

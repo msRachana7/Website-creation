@@ -48,7 +48,7 @@ const Labs = () => {
       </div>
 
       {/* CRM Labs Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white" id="crm-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             {/* Title - Left Aligned */}
@@ -88,7 +88,7 @@ const Labs = () => {
       </section>
 
       {/* Data Labs Section */}
-      <section className="py-20 bg-indigo-50">
+      <section className="py-20 bg-indigo-50" id="data-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             {/* Title - Right Aligned */}

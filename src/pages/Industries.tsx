@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Navigation from "@/components/Navigation";
-import industryDiversityImg from "@/assets/industries-collaboration.jpg";
+import industryDiversityImg from "@/assets/industries-collaboration-abstract.jpg";
 import serverInfrastructureImg from "@/assets/industry-server-infrastructure.jpg";
 import innovationNetworkImg from "@/assets/industry-innovation-network.jpg";
 import analyticsDashboardImg from "@/assets/industry-analytics-dashboard.jpg";
@@ -52,7 +52,7 @@ const Industries = () => {
         </div>
 
         {/* Main Section: Two-Column Layout */}
-        <div className="container mx-auto px-6 mb-16">
+        <div className="container mx-auto px-6 mb-16" id="industry-selector">
           <div className="flex flex-col lg:flex-row bg-white rounded-lg overflow-hidden shadow-lg max-w-6xl mx-auto">
             
             {/* Left Sidebar */}

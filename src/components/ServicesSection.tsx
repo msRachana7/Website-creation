@@ -1,9 +1,9 @@
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { cmsContent } from '@/lib/cms';
-import serviceStrategy from '@/assets/service-strategy.jpg';
-import serviceDelivery from '@/assets/service-delivery.jpg';
-import serviceManaged from '@/assets/service-managed.jpg';
-import serviceProduct from '@/assets/service-product.jpg';
+import serviceStrategy from '@/assets/service-strategy-abstract.jpg';
+import serviceDelivery from '@/assets/service-delivery-abstract.jpg';
+import serviceManaged from '@/assets/service-managed-abstract.jpg';
+import serviceProduct from '@/assets/service-product-abstract.jpg';
 
 const ServicesSection = () => {
   const serviceCards = [

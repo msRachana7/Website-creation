@@ -78,7 +78,7 @@ const Services = () => {
         </div>
 
         {/* Two-Column Layout */}
-        <div className="container mx-auto px-6 mb-16">
+        <div className="container mx-auto px-6 mb-16" id="service-selector">
           <div className="flex flex-col lg:flex-row bg-white rounded-lg overflow-hidden shadow-lg max-w-6xl mx-auto">
             
             {/* Left Sidebar */}

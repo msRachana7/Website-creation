@@ -1,4 +1,4 @@
-import teamCollaboration from '@/assets/team-collaboration-diverse.jpg';
+import teamCollaboration from '@/assets/team-collaboration-abstract.jpg';
 import { cmsContent } from '@/lib/cms';
 
 const TeamSection = () => {
