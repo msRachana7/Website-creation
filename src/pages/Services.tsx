@@ -113,46 +113,31 @@ const Services = () => {
             </div>
 
             {/* Right Content Panel */}
-            <div className="flex-1 flex">
-              {/* Content */}
-              <div className="flex-1 p-8 bg-white">
-                {selectedServiceData && (
-                  <div className="space-y-6">
-                    {/* Service Title */}
-                    <h2 className="text-2xl lg:text-3xl font-bold text-bright-purple font-sarabun">
-                      {selectedServiceData.title}
-                    </h2>
-                    
-                    {/* Service Description */}
-                    <p className="text-base text-brand-black leading-relaxed font-sarabun">
-                      {selectedServiceData.description}
-                    </p>
+            <div className="flex-1 p-8 bg-white">
+              {selectedServiceData && (
+                <div className="space-y-6">
+                  {/* Service Title */}
+                  <h2 className="text-2xl lg:text-3xl font-bold text-bright-purple font-sarabun">
+                    {selectedServiceData.title}
+                  </h2>
+                  
+                  {/* Service Description */}
+                  <p className="text-base text-brand-black leading-relaxed font-sarabun">
+                    {selectedServiceData.description}
+                  </p>
 
-                    {/* Learn More Button */}
-                    <div className="pt-4">
-                      <Button 
-                        variant="outline" 
-                        className="group bg-white border-2 border-mid-purple text-mid-purple hover:bg-bright-purple/10 transition-all duration-300 font-sarabun font-medium px-6 py-2"
-                      >
-                        LEARN MORE
-                        <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                      </Button>
-                    </div>
+                  {/* Learn More Button */}
+                  <div className="pt-4">
+                    <Button 
+                      variant="outline" 
+                      className="group bg-white border-2 border-mid-purple text-mid-purple hover:bg-bright-purple/10 transition-all duration-300 font-sarabun font-medium px-6 py-2"
+                    >
+                      LEARN MORE
+                      <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
+                    </Button>
                   </div>
-                )}
-              </div>
-              
-              {/* Right Image */}
-              <div className="hidden lg:block lg:w-64 xl:w-80">
-                <div className="h-full relative overflow-hidden">
-                  <img 
-                    src={crmAnalyticsImg} 
-                    alt="Service analytics dashboard" 
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-br from-bright-purple/10 to-transparent"></div>
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </div>

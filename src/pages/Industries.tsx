@@ -297,14 +297,6 @@ const Industries = () => {
               </h2>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl">
                 <article className="space-y-4">
-                  <div className="relative overflow-hidden rounded-lg">
-                    <img 
-                      src={analyticsDashboardImg} 
-                      alt="Analytics dashboard insights" 
-                      className="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-br from-mid-purple/10 to-transparent"></div>
-                  </div>
                   <h3 className="text-xl font-bold text-navy-blue font-sarabun">
                     Digital Transformation in Financial Services
                   </h3>
@@ -321,14 +313,6 @@ const Industries = () => {
                 </article>
                 
                 <article className="space-y-4">
-                  <div className="relative overflow-hidden rounded-lg">
-                    <img 
-                      src={serverInfrastructureImg} 
-                      alt="Technology infrastructure" 
-                      className="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-br from-mid-purple/10 to-transparent"></div>
-                  </div>
                   <h3 className="text-xl font-bold text-navy-blue font-sarabun">
                     The Future of Cloud Infrastructure
                   </h3>
@@ -345,19 +329,11 @@ const Industries = () => {
                 </article>
                 
                 <article className="space-y-4">
-                  <div className="relative overflow-hidden rounded-lg">
-                    <img 
-                      src={innovationNetworkImg} 
-                      alt="Innovation and collaboration" 
-                      className="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-br from-mid-purple/10 to-transparent"></div>
-                  </div>
                   <h3 className="text-xl font-bold text-navy-blue font-sarabun">
-                    Innovation Through Strategic Partnerships
+                    AI-Driven Customer Experience Innovation
                   </h3>
                   <p className="text-brand-black font-sarabun">
-                    Building collaborative ecosystems that drive innovation and create sustainable competitive advantages.
+                    Leveraging artificial intelligence to create personalized, engaging customer experiences that drive business growth and satisfaction.
                   </p>
                   <Button 
                     variant="outline" 

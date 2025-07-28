@@ -53,5 +53,52 @@ export const cmsContent = {
   },
   tagline: {
     text: "amplify the outcomes"
+  },
+  industries: {
+    title: "Industry Expertise",
+    subtitle: "Empowering global sectors with innovative solutions",
+    description: "We serve diverse industries with specialized solutions tailored to meet unique sector challenges and regulatory requirements."
+  },
+  labs: {
+    title: "Labs & Incubation",
+    hero: {
+      title: "TestBelt Innovation Platform",
+      description: "Advanced testing framework revolutionizing automated quality assurance through intelligent test generation, real-time monitoring, and predictive failure detection across enterprise applications."
+    },
+    crmLabs: {
+      title: "CRM Labs",
+      projects: [
+        {
+          name: "PharmaSalesMX",
+          title: "Pharmaceutical Sales Intelligence",
+          description: "Revolutionary pharmaceutical sales intelligence system providing data-driven insights, compliance management, and automated reporting for healthcare professionals."
+        },
+        {
+          name: "Agentic AI Solutions",
+          title: "Next-Generation CRM Automation",
+          description: "Revolutionary AI agents that understand customer context, automate complex workflows, and provide intelligent recommendations to enhance customer relationships."
+        },
+        {
+          name: "VisionBenchAI",
+          title: "Visual Analytics Platform",
+          description: "Advanced computer vision technology that analyzes customer behavior, processes visual data, and provides actionable insights for enhanced customer engagement."
+        },
+        {
+          name: "SupplyChainAI",
+          title: "Customer Supply Integration",
+          description: "Intelligent supply chain platform that connects customer demand with real-time inventory management, ensuring optimal product availability and customer satisfaction."
+        }
+      ]
+    },
+    dataLabs: {
+      title: "Data Labs",
+      projects: [
+        {
+          name: "TestBelt",
+          title: "Data Quality Assurance",
+          description: "Comprehensive testing framework that ensures data integrity, validates analytical models, and maintains high-quality data pipelines for reliable business intelligence."
+        }
+      ]
+    }
   }
 };
