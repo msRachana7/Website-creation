@@ -177,7 +177,9 @@ const Navigation = () => {
                 key={item.name}
                 className="relative"
                 onMouseEnter={() => item.dropdown && setActiveDropdown(item.name)}
-                onMouseLeave={() => setActiveDropdown(null)}
+                onMouseLeave={() => {
+                  setTimeout(() => setActiveDropdown(null), 500);
+                }}
               >
                 <a
                   href={item.href}
