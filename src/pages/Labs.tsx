@@ -73,12 +73,12 @@ const Labs = () => {
                 <img 
                   src={labsPharmasalesImage} 
                   alt="Pharma sales lab visualization"
-                  className="w-full h-40 object-cover rounded-lg shadow-xl"
+                  className="w-full h-[210px] object-cover rounded-lg shadow-xl"
                 />
                 <img 
                   src={crmDashboardImage} 
                   alt="Abstract CRM dashboard visualization"
-                  className="w-full h-40 object-cover rounded-lg shadow-xl"
+                  className="w-full h-[210px] object-cover rounded-lg shadow-xl"
                 />
               </div>
             </div>
@@ -110,8 +110,8 @@ const Labs = () => {
                 {cmsContent.labs.dataLabs.projects.map((project, index) => (
                   <div 
                     key={index} 
-                    className={`${project.name === 'TestBelt' ? 'p-6 rounded-lg w-full' : 'space-y-3'}`}
-                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--greyish-purple))' } : {}}
+                    className={`${project.name === 'TestBelt' ? 'p-6 rounded-lg' : 'space-y-3'}`}
+                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--greyish-purple) / 0.7)' } : {}}
                   >
                     <div className={project.name === 'TestBelt' ? 'space-y-3' : 'space-y-3'}>
                       <h3 className="text-xl font-bold text-mid-purple font-sarabun">
@@ -120,7 +120,7 @@ const Labs = () => {
                       <h4 className="text-lg font-semibold text-navy-blue font-sarabun">
                         {project.title}
                       </h4>
-                      <p className="text-gray-700 leading-relaxed font-sarabun">
+                      <p className={`text-gray-700 leading-relaxed font-sarabun ${project.name === 'TestBelt' ? 'w-full' : ''}`}>
                         {project.description}
                       </p>
                     </div>
