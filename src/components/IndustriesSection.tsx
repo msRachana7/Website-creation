@@ -55,7 +55,7 @@ const IndustriesSection = () => {
   ];
 
   return (
-    <section className="py-28 bg-background">
+    <section className="py-20 bg-background">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
@@ -73,56 +73,37 @@ const IndustriesSection = () => {
         </div>
 
         {/* Two-column layout */}
-        <div className="grid lg:grid-cols-2 gap-12 items-start mb-24">
-          {/* Left sidebar - Industries list with image */}
-          <div className="space-y-8">
-            <div className="bg-gradient-to-br from-deep-indigo to-navy-blue rounded-2xl p-8 shadow-lg">
-              <div className="flex items-start gap-6 mb-8">
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-white font-sarabun">Industries We Serve</h3>
-                </div>
-                <div className="flex-shrink-0">
-                  <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300 w-32">
-                    <CardContent className="p-0">
-                      <div className="h-24 overflow-hidden">
-                        <img
-                          src={industriesTechnology}
-                          alt="Technology solutions"
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                      </div>
-                    </CardContent>
-                  </Card>
-                </div>
-              </div>
-              <div className="space-y-4">
-                {industries.map((industry, index) => (
-                  <div
-                    key={index}
-                    className="flex items-center space-x-4 p-4 rounded-lg bg-white/10 hover:bg-white/20 transition-all duration-300 cursor-pointer group"
-                  >
-                    <div className="text-white group-hover:text-mid-purple transition-colors duration-300">
-                      {industry.icon}
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-white group-hover:text-mid-purple transition-colors duration-300 font-sarabun">
-                        {industry.name}
-                      </h4>
-                      <p className="text-sm text-white/80 group-hover:text-mid-purple/80 transition-colors duration-300 font-sarabun">
-                        {industry.description}
-                      </p>
-                    </div>
+        <div className="grid lg:grid-cols-2 gap-12 items-start mb-20">
+          {/* Left sidebar - Industries list */}
+          <div className="bg-gradient-to-br from-deep-indigo to-navy-blue rounded-2xl p-8 shadow-lg">
+            <h3 className="text-2xl font-bold text-white mb-8 font-sarabun">Industries We Serve</h3>
+            <div className="space-y-4">
+              {industries.map((industry, index) => (
+                <div
+                  key={index}
+                  className="flex items-center space-x-4 p-4 rounded-lg bg-white/10 hover:bg-white/20 transition-all duration-300 cursor-pointer group"
+                >
+                  <div className="text-white group-hover:text-mid-purple transition-colors duration-300">
+                    {industry.icon}
                   </div>
-                ))}
-              </div>
-              <Button 
-                className="w-full mt-8 bg-mid-purple hover:bg-mid-purple/90 text-white border-none font-sarabun"
-                size="lg"
-              >
-                Explore All Industries
-                <ArrowRight className="w-4 h-4 ml-2" />
-              </Button>
+                  <div>
+                    <h4 className="font-semibold text-white group-hover:text-mid-purple transition-colors duration-300 font-sarabun">
+                      {industry.name}
+                    </h4>
+                    <p className="text-sm text-white/80 group-hover:text-mid-purple/80 transition-colors duration-300 font-sarabun">
+                      {industry.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
+            <Button 
+              className="w-full mt-8 bg-mid-purple hover:bg-mid-purple/90 text-white border-none font-sarabun"
+              size="lg"
+            >
+              Explore All Industries
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Button>
           </div>
 
           {/* Right content - Images and description */}
@@ -156,39 +137,36 @@ const IndustriesSection = () => {
           </div>
         </div>
 
-        {/* Bottom section with nested structure */}
-        <div className="mt-24">
-          {/* Industry Partnerships section */}
-          <div className="text-left max-w-2xl">
+        {/* Bottom sections with left/right alignment */}
+        <div className="grid lg:grid-cols-2 gap-16 mt-20">
+          {/* Left aligned section */}
+          <div className="text-left">
             <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
             <p className="text-muted-foreground mb-6 font-sarabun">
               We collaborate with industry leaders to create solutions that address sector-specific challenges 
               and opportunities in the digital economy.
             </p>
-            
-            {/* Innovation Hub nested under Industry Partnerships */}
-            <div className="ml-8 mt-8 pl-6 border-l-2 border-mid-purple/30">
-              <h4 className="text-xl font-bold text-foreground mb-4 font-sarabun">Innovation Hub</h4>
-              <p className="text-muted-foreground mb-6 font-sarabun">
-                Our dedicated research and development center focuses on emerging technologies and 
-                cross-industry innovation patterns.
-              </p>
-              <Button 
-                variant="outline" 
-                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-              >
-                Learn More
-              </Button>
-            </div>
-            
-            <div className="mt-8">
-              <Button 
-                variant="outline" 
-                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-              >
-                View Partners
-              </Button>
-            </div>
+            <Button 
+              variant="outline" 
+              className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
+            >
+              View Partners
+            </Button>
+          </div>
+
+          {/* Right aligned section */}
+          <div className="text-right">
+            <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
+            <p className="text-muted-foreground mb-6 font-sarabun">
+              Our dedicated research and development center focuses on emerging technologies and 
+              cross-industry innovation patterns.
+            </p>
+            <Button 
+              variant="outline" 
+              className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
+            >
+              Learn More
+            </Button>
           </div>
         </div>
       </div>
