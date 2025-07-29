@@ -117,9 +117,9 @@ const IndustriesSection = () => {
               ))}
             </div>
             <div className="flex justify-center">
-              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300 w-full max-w-md">
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                 <CardContent className="p-0">
-                  <div className="h-[260px] overflow-hidden">
+                  <div className="h-[480px] w-[650px] overflow-hidden">
                     <img
                       src={images[2].src}
                       alt={images[2].alt}
@@ -134,7 +134,7 @@ const IndustriesSection = () => {
 
         {/* Bottom sections - full width centered */}
         <div className="py-20">
-          <div className="max-w-4xl mx-auto text-center space-y-20">
+          <div className="max-w-4xl mx-auto text-center space-y-32">
             {/* Industry Partnerships */}
             <div>
               <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
@@ -169,7 +169,7 @@ const IndustriesSection = () => {
                 Our dedicated research and development center focuses on emerging technologies and 
                 cross-industry innovation patterns.
               </p>
-              <div className="flex flex-wrap justify-center gap-8 text-muted-foreground font-sarabun">
+              <div className="flex justify-center gap-8 text-muted-foreground font-sarabun">
                 <div className="flex items-center gap-3">
                   <Zap className="w-8 h-8 text-accent" />
                   <span>AI & Machine Learning Research</span>
