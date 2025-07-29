@@ -119,7 +119,7 @@ const IndustriesSection = () => {
             <div className="flex justify-center">
               <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                 <CardContent className="p-0">
-                  <div className="h-[480px] w-[650px] overflow-hidden">
+                  <div className="h-[440px] w-[650px] overflow-hidden">
                     <img
                       src={images[2].src}
                       alt={images[2].alt}
