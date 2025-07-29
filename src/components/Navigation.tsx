@@ -49,14 +49,56 @@ const Navigation = () => {
     if (parentItem === 'Industries') {
       if (location.pathname !== '/industries') {
         navigate('/industries');
-        // Wait for navigation then scroll
+        // Wait for navigation then scroll to specific industry
         setTimeout(() => {
+          const industrySelections = {
+            'Telecommunications': 'Telecommunications',
+            'Public Sector': 'Public Sector', 
+            'Financial Services': 'Financial Services',
+            'Manufacturing': 'Manufacturing',
+            'Retail & Commerce': 'Retail & Commerce',
+            'Pharmaceuticals & Life Sciences': 'Pharmaceuticals & Life Sciences',
+            'Engineering': 'Engineering',
+            'Services': 'Services'
+          };
+          
+          // Set the selected industry by triggering a click on the corresponding button
+          const buttons = document.querySelectorAll('[data-industry-name]');
+          const targetButton = Array.from(buttons).find(btn => 
+            btn.getAttribute('data-industry-name') === industrySelections[dropdownItem as keyof typeof industrySelections]
+          ) as HTMLButtonElement;
+          
+          if (targetButton) {
+            targetButton.click();
+          }
+          
           const element = document.getElementById('industry-selector');
           if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
           }
-        }, 100);
+        }, 200);
       } else {
+        // Set the selected industry by triggering a click on the corresponding button
+        const industrySelections = {
+          'Telecommunications': 'Telecommunications',
+          'Public Sector': 'Public Sector', 
+          'Financial Services': 'Financial Services',
+          'Manufacturing': 'Manufacturing',
+          'Retail & Commerce': 'Retail & Commerce',
+          'Pharmaceuticals & Life Sciences': 'Pharmaceuticals & Life Sciences',
+          'Engineering': 'Engineering',
+          'Services': 'Services'
+        };
+        
+        const buttons = document.querySelectorAll('[data-industry-name]');
+        const targetButton = Array.from(buttons).find(btn => 
+          btn.getAttribute('data-industry-name') === industrySelections[dropdownItem as keyof typeof industrySelections]
+        ) as HTMLButtonElement;
+        
+        if (targetButton) {
+          targetButton.click();
+        }
+        
         const element = document.getElementById('industry-selector');
         if (element) {
           element.scrollIntoView({ behavior: 'smooth' });

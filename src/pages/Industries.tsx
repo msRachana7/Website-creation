@@ -38,7 +38,7 @@ const Industries = () => {
   const selectedIndustryData = industries.find(industry => industry.name === selectedIndustry);
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-greyish-purple-bg">
       <Navigation />
       
       {/* Top Spacing */}
@@ -67,6 +67,7 @@ const Industries = () => {
                   return (
                     <button
                       key={industry.name}
+                      data-industry-name={industry.name}
                       onClick={() => setSelectedIndustry(industry.name)}
                       className={`w-full flex items-center gap-3 p-3 rounded-md transition-all duration-300 text-left font-sarabun text-sm ${
                         isActive 
@@ -99,17 +100,6 @@ const Industries = () => {
                   <p className="text-base text-brand-black leading-relaxed font-sarabun">
                     Comprehensive solutions tailored for {selectedIndustryData.name.toLowerCase()}, delivering innovative technology implementations that drive operational efficiency, enhance customer experience, and accelerate digital transformation initiatives.
                   </p>
-
-                  {/* Learn More Button */}
-                  <div className="pt-4">
-                    <Button 
-                      variant="outline" 
-                      className="group bg-white border-2 border-bright-purple text-bright-purple hover:bg-bright-purple/10 transition-all duration-300 font-sarabun font-medium px-6 py-2"
-                    >
-                      LEARN MORE
-                      <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
-                  </div>
                 </div>
               )}
             </div>
@@ -117,12 +107,12 @@ const Industries = () => {
         </div>
 
         {/* Full-Width Sections with Alternating Layout */}
-        <div className="space-y-0">
+        <div className="space-y-12">
           
           {/* Industry List Section - White Background, Left Text / Right Image */}
-          <section className="py-16 bg-white">
+          <section className="py-20 bg-white">
             <div className="container mx-auto px-6">
-              <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="grid lg:grid-cols-2 gap-16 items-center">
                 {/* Text Content */}
                 <div className="space-y-6">
                   <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple font-sarabun">
@@ -167,9 +157,9 @@ const Industries = () => {
           </section>
 
           {/* Technology Partners Section - Greyish Purple Background, Right Text / Left Image */}
-          <section className="py-16 bg-greyish-purple">
+          <section className="py-20 bg-greyish-purple">
             <div className="container mx-auto px-6">
-              <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="grid lg:grid-cols-2 gap-16 items-center">
                 {/* Image */}
                 <div className="relative">
                   <div className="relative overflow-hidden rounded-lg shadow-lg">
@@ -214,9 +204,9 @@ const Industries = () => {
           </section>
 
           {/* Industry Partners Section - White Background, Left Text / Right Image */}
-          <section className="py-16 bg-white">
+          <section className="py-20 bg-white">
             <div className="container mx-auto px-6">
-              <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="grid lg:grid-cols-2 gap-16 items-center">
                 {/* Text Content */}
                 <div className="space-y-6">
                   <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple font-sarabun">
@@ -261,7 +251,7 @@ const Industries = () => {
           </section>
 
           {/* Customer Snippets Section - Greyish Purple Background */}
-          <section className="py-16 bg-greyish-purple">
+          <section className="py-20 bg-greyish-purple">
             <div className="container mx-auto px-6">
               <h2 className="text-2xl lg:text-3xl font-bold text-bright-purple mb-8 font-sarabun">
                 Customer Snippets
@@ -290,7 +280,7 @@ const Industries = () => {
           </section>
 
           {/* Thought Leadership / Blogs Section - White Background */}
-          <section className="py-16 bg-white">
+          <section className="py-20 bg-white">
             <div className="container mx-auto px-6">
               <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple mb-8 font-sarabun">
                 Thought Leadership / Blogs
