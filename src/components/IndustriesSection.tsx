@@ -116,13 +116,24 @@ const IndustriesSection = () => {
                 </Card>
               ))}
             </div>
-            <div className="flex justify-center">
-              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300 w-full max-w-md">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                 <CardContent className="p-0">
-                  <div className="h-[60px] overflow-hidden">
+                  <div className="h-48 overflow-hidden">
                     <img
                       src={images[2].src}
                       alt={images[2].alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-0">
+                  <div className="h-48 overflow-hidden">
+                    <img
+                      src={images[0].src}
+                      alt={images[0].alt}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                   </div>
@@ -132,61 +143,67 @@ const IndustriesSection = () => {
           </div>
         </div>
 
-        {/* Bottom sections - full width */}
-        <div className="mt-8 space-y-12">
-          {/* Industry Partnerships */}
-          <div className="text-left">
-            <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
-            <p className="text-muted-foreground mb-6 font-sarabun">
-              We collaborate with industry leaders to create solutions that address sector-specific challenges 
-              and opportunities in the digital economy.
-            </p>
-            <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
-              <div className="flex items-center gap-2">
-                <Cloud className="w-8 h-8 text-mid-purple" />
-                <span>Salesforce</span>
+        {/* Bottom sections - restructured */}
+        <div className="grid lg:grid-cols-2 gap-16 mt-8">
+          {/* Left side - stacked sections */}
+          <div className="space-y-12">
+            {/* Industry Partnerships */}
+            <div className="text-left">
+              <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
+              <p className="text-muted-foreground mb-6 font-sarabun">
+                We collaborate with industry leaders to create solutions that address sector-specific challenges 
+                and opportunities in the digital economy.
+              </p>
+              <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-2">
+                  <Cloud className="w-5 h-5 text-mid-purple" />
+                  <span>Salesforce</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Database className="w-5 h-5 text-mid-purple" />
+                  <span>Data Bricks</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Building2 className="w-5 h-5 text-mid-purple" />
+                  <span>JFrog</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-mid-purple" />
+                  <span>HCL Volt MX</span>
+                </div>
               </div>
-              <div className="flex items-center gap-2">
-                <Database className="w-8 h-8 text-mid-purple" />
-                <span>Data Bricks</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Building2 className="w-8 h-8 text-mid-purple" />
-                <span>JFrog</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Zap className="w-8 h-8 text-mid-purple" />
-                <span>HCL Volt MX</span>
+            </div>
+
+            {/* Innovation Hub under Industry Partnerships with added gap */}
+            <div className="text-left mt-12">
+              <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
+              <p className="text-muted-foreground mb-6 font-sarabun">
+                Our dedicated research and development center focuses on emerging technologies and 
+                cross-industry innovation patterns.
+              </p>
+              <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-accent" />
+                  <span>AI & Machine Learning Research</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Globe className="w-5 h-5 text-accent" />
+                  <span>Blockchain & Cryptocurrency</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Users className="w-5 h-5 text-accent" />
+                  <span>IoT & Edge Computing</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Building2 className="w-5 h-5 text-accent" />
+                  <span>Quantum Computing Initiatives</span>
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Innovation Hub */}
-          <div className="text-left">
-            <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
-            <p className="text-muted-foreground mb-6 font-sarabun">
-              Our dedicated research and development center focuses on emerging technologies and 
-              cross-industry innovation patterns.
-            </p>
-            <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
-              <div className="flex items-center gap-2">
-                <Zap className="w-8 h-8 text-accent" />
-                <span>AI & Machine Learning Research</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Globe className="w-8 h-8 text-accent" />
-                <span>Blockchain & Cryptocurrency</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Users className="w-8 h-8 text-accent" />
-                <span>IoT & Edge Computing</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Building2 className="w-8 h-8 text-accent" />
-                <span>Quantum Computing Initiatives</span>
-              </div>
-            </div>
-          </div>
+          {/* Right side - empty for balance */}
+          <div></div>
         </div>
       </div>
     </section>

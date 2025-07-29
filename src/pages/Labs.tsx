@@ -73,12 +73,12 @@ const Labs = () => {
                 <img 
                   src={labsPharmasalesImage} 
                   alt="Pharma sales lab visualization"
-                  className="w-full h-[60px] object-cover rounded-lg shadow-xl"
+                  className="w-full h-40 object-cover rounded-lg shadow-xl"
                 />
                 <img 
                   src={crmDashboardImage} 
                   alt="Abstract CRM dashboard visualization"
-                  className="w-full h-[60px] object-cover rounded-lg shadow-xl"
+                  className="w-full h-40 object-cover rounded-lg shadow-xl"
                 />
               </div>
             </div>
@@ -87,7 +87,7 @@ const Labs = () => {
       </section>
 
       {/* Data Labs Section */}
-      <section className="py-20 bg-greyish-purple/80" id="data-labs">
+      <section className="py-20 bg-greyish-purple" id="data-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             {/* Title - Right Aligned */}
@@ -110,8 +110,8 @@ const Labs = () => {
                 {cmsContent.labs.dataLabs.projects.map((project, index) => (
                   <div 
                     key={index} 
-                    className={`${project.name === 'TestBelt' ? 'absolute inset-0 p-6 rounded-lg' : 'space-y-3'}`}
-                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--greyish-purple) / 0.9)' } : {}}
+                    className={`${project.name === 'TestBelt' ? 'p-6 rounded-lg w-full' : 'space-y-3'}`}
+                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--greyish-purple))' } : {}}
                   >
                     <div className={project.name === 'TestBelt' ? 'space-y-3' : 'space-y-3'}>
                       <h3 className="text-xl font-bold text-mid-purple font-sarabun">
