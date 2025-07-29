@@ -29,13 +29,6 @@ const Labs = () => {
                   {cmsContent.labs.hero.description}
                 </p>
                 
-                <Button 
-                  variant="outline" 
-                  className="border-2 border-bright-purple text-bright-purple hover:bg-bright-purple hover:text-white transition-all duration-300 font-sarabun font-semibold w-fit"
-                >
-                  Learn More
-                  <ArrowRight className="ml-2 w-4 h-4" />
-                </Button>
               </div>
               
               {/* Right Column - Empty/Whitespace */}
@@ -57,7 +50,7 @@ const Labs = () => {
             </h2>
             
             <div className="grid lg:grid-cols-2 gap-12 items-center">
-              {/* Left Column - Project List */}
+               {/* Left Column - Project List */}
               <div className="space-y-8">
                 {cmsContent.labs.crmLabs.projects.map((project, index) => (
                   <div key={index} className="space-y-3">
@@ -109,7 +102,11 @@ const Labs = () => {
               {/* Right Column - Project List */}
               <div className="space-y-8">
                 {cmsContent.labs.dataLabs.projects.map((project, index) => (
-                  <div key={index} className="space-y-3">
+                  <div 
+                    key={index} 
+                    className={`space-y-3 ${project.name === 'TestBelt' ? 'p-6 rounded-lg' : ''}`}
+                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--light-purple))' } : {}}
+                  >
                     <h3 className="text-xl font-bold text-mid-purple font-sarabun">
                       {project.name}
                     </h3>

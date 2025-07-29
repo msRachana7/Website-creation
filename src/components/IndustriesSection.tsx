@@ -154,12 +154,24 @@ const IndustriesSection = () => {
                 We collaborate with industry leaders to create solutions that address sector-specific challenges 
                 and opportunities in the digital economy.
               </p>
-              <Button 
-                variant="outline" 
-                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-              >
-                View Partners
-              </Button>
+              <div className="space-y-3 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
+                  <span>Microsoft Partner Network</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
+                  <span>Salesforce Gold Partner</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
+                  <span>AWS Advanced Consulting Partner</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
+                  <span>Google Cloud Technology Partner</span>
+                </div>
+              </div>
             </div>
 
             {/* Innovation Hub under Industry Partnerships with added gap */}
@@ -169,12 +181,24 @@ const IndustriesSection = () => {
                 Our dedicated research and development center focuses on emerging technologies and 
                 cross-industry innovation patterns.
               </p>
-              <Button 
-                variant="outline" 
-                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-              >
-                Explore Innovation
-              </Button>
+              <div className="space-y-3 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>AI & Machine Learning Research</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>Blockchain & Cryptocurrency</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>IoT & Edge Computing</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>Quantum Computing Initiatives</span>
+                </div>
+              </div>
             </div>
           </div>
 

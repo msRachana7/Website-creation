@@ -165,9 +165,9 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+            <a href="/" className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent cursor-pointer">
               Alphaleo
-            </h1>
+            </a>
           </div>
 
           {/* Navigation Menu */}

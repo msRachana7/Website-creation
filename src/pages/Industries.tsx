@@ -65,7 +65,7 @@ const Industries = () => {
 
         {/* Main Section: Two-Column Layout */}
         <div className="container mx-auto px-6 mb-16" id="industry-selector">
-          <div className="flex flex-col lg:flex-row bg-white rounded-lg overflow-hidden shadow-lg max-w-6xl mx-auto">
+          <div className="flex flex-col lg:flex-row rounded-lg overflow-hidden shadow-lg max-w-6xl mx-auto" style={{ backgroundColor: 'hsl(var(--light-purple))' }}>
             
             {/* Left Sidebar */}
             <div className="lg:w-80 bg-deep-indigo p-6">
@@ -99,7 +99,7 @@ const Industries = () => {
             </div>
 
             {/* Right Panel */}
-            <div className="flex-1 p-8 bg-white">
+            <div className="flex-1 p-8" style={{ backgroundColor: 'hsl(var(--light-purple))' }}>
               {selectedIndustryData && (
                 <div className="space-y-6">
                   {/* Industry Title */}

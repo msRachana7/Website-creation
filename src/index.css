@@ -17,6 +17,7 @@ All colors MUST be HSL.
     --black: 0 0% 0%;               /* #000000 */
     --greyish-purple: 270 20% 86%;  /* #DAD3E8 */
     --greyish-purple-bg: 270 28% 94%;  /* #ECE9F5 */
+    --light-purple: 270 30% 96%;  /* Very light purple for selectors */
     
     /* Industry Green Colors */
     --emerald-900: 152 81% 13%;     /* #064e3b */
