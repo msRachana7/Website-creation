@@ -6,6 +6,7 @@ import { cmsContent } from '@/lib/cms';
 // Import generated images
 import crmDashboardImage from '@/assets/crm-abstract-dashboard.jpg';
 import dataPipelinesImage from '@/assets/data-pipelines-abstract.jpg';
+import labsPharmasalesImage from '@/assets/labs-pharmasales.jpg';
 
 const Labs = () => {
 
@@ -67,12 +68,17 @@ const Labs = () => {
                 ))}
               </div>
               
-              {/* Right Column - Abstract Image */}
-              <div className="flex justify-center">
+              {/* Right Column - Stacked Images */}
+              <div className="space-y-4">
+                <img 
+                  src={labsPharmasalesImage} 
+                  alt="Pharma sales lab visualization"
+                  className="w-full h-40 object-cover rounded-lg shadow-xl"
+                />
                 <img 
                   src={crmDashboardImage} 
                   alt="Abstract CRM dashboard visualization"
-                  className="w-full h-80 object-cover rounded-lg shadow-xl"
+                  className="w-full h-40 object-cover rounded-lg shadow-xl"
                 />
               </div>
             </div>
@@ -104,18 +110,20 @@ const Labs = () => {
                 {cmsContent.labs.dataLabs.projects.map((project, index) => (
                   <div 
                     key={index} 
-                    className={`space-y-3 ${project.name === 'TestBelt' ? 'p-6 rounded-lg' : ''}`}
-                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--light-purple))' } : {}}
+                    className={`${project.name === 'TestBelt' ? 'p-6 rounded-lg w-full' : 'space-y-3'}`}
+                    style={project.name === 'TestBelt' ? { backgroundColor: 'hsl(var(--greyish-purple))' } : {}}
                   >
-                    <h3 className="text-xl font-bold text-mid-purple font-sarabun">
-                      {project.name}
-                    </h3>
-                    <h4 className="text-lg font-semibold text-navy-blue font-sarabun">
-                      {project.title}
-                    </h4>
-                    <p className="text-gray-700 leading-relaxed font-sarabun">
-                      {project.description}
-                    </p>
+                    <div className={project.name === 'TestBelt' ? 'space-y-3' : 'space-y-3'}>
+                      <h3 className="text-xl font-bold text-mid-purple font-sarabun">
+                        {project.name}
+                      </h3>
+                      <h4 className="text-lg font-semibold text-navy-blue font-sarabun">
+                        {project.title}
+                      </h4>
+                      <p className="text-gray-700 leading-relaxed font-sarabun">
+                        {project.description}
+                      </p>
+                    </div>
                   </div>
                 ))}
               </div>

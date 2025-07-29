@@ -1,4 +1,4 @@
-import { Building2, Globe, Zap, Users, ArrowRight } from 'lucide-react';
+import { Building2, Globe, Zap, Users, ArrowRight, Cloud, Database } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import industriesCollaboration from '@/assets/industries-collaboration-abstract.jpg';
@@ -154,22 +154,22 @@ const IndustriesSection = () => {
                 We collaborate with industry leaders to create solutions that address sector-specific challenges 
                 and opportunities in the digital economy.
               </p>
-              <div className="space-y-3 text-muted-foreground font-sarabun">
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
-                  <span>Microsoft Partner Network</span>
+              <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-2">
+                  <Cloud className="w-5 h-5 text-mid-purple" />
+                  <span>Salesforce</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
-                  <span>Salesforce Gold Partner</span>
+                <div className="flex items-center gap-2">
+                  <Database className="w-5 h-5 text-mid-purple" />
+                  <span>Data Bricks</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
-                  <span>AWS Advanced Consulting Partner</span>
+                <div className="flex items-center gap-2">
+                  <Building2 className="w-5 h-5 text-mid-purple" />
+                  <span>JFrog</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-mid-purple rounded-full"></div>
-                  <span>Google Cloud Technology Partner</span>
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-mid-purple" />
+                  <span>HCL Volt MX</span>
                 </div>
               </div>
             </div>
@@ -181,21 +181,21 @@ const IndustriesSection = () => {
                 Our dedicated research and development center focuses on emerging technologies and 
                 cross-industry innovation patterns.
               </p>
-              <div className="space-y-3 text-muted-foreground font-sarabun">
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+              <div className="flex flex-wrap gap-6 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-accent" />
                   <span>AI & Machine Learning Research</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                <div className="flex items-center gap-2">
+                  <Globe className="w-5 h-5 text-accent" />
                   <span>Blockchain & Cryptocurrency</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                <div className="flex items-center gap-2">
+                  <Users className="w-5 h-5 text-accent" />
                   <span>IoT & Edge Computing</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                <div className="flex items-center gap-2">
+                  <Building2 className="w-5 h-5 text-accent" />
                   <span>Quantum Computing Initiatives</span>
                 </div>
               </div>

@@ -80,14 +80,6 @@ const Services = () => {
           </h1>
         </div>
 
-        {/* Header Tagline */}
-        <div className="text-center mb-12">
-          <div className="container mx-auto px-6">
-            <h2 className="text-2xl lg:text-3xl font-sarabun text-navy-blue max-w-4xl mx-auto">
-              Trusted partners that drive real adoption and value for financial institutions.
-            </h2>
-          </div>
-        </div>
 
         {/* Two-Column Layout */}
         <div className="container mx-auto px-6 mb-16" id="service-selector">
