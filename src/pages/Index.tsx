@@ -11,15 +11,10 @@ const Index = () => {
     <div className="min-h-screen">
       <Navigation />
       <HeroSection />
-      <div className="py-16"></div>
       <TaglineSection />
-      <div className="py-16"></div>
       <TeamSection />
-      <div className="py-16"></div>
       <IndustriesSection />
-      <div className="py-16"></div>
       <ServicesSection />
-      <div className="py-16"></div>
       <Footer />
     </div>
   );

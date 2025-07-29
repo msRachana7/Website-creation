@@ -1,13 +1,11 @@
 import { Building2, Globe, Zap, Users, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { useNavigate } from 'react-router-dom';
 import industriesCollaboration from '@/assets/industries-collaboration-abstract.jpg';
 import industriesTechnology from '@/assets/industries-technology.jpg';
 import industriesTransformation from '@/assets/industries-transformation-abstract.jpg';
 
 const IndustriesSection = () => {
-  const navigate = useNavigate();
   const industries = [
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -101,14 +99,13 @@ const IndustriesSection = () => {
             </div>
           </div>
 
-          {/* Right content - Images aligned with Industries We Serve box */}
-          <div className="space-y-4">
-            {/* Two small images on top, side by side */}
-            <div className="grid grid-cols-2 gap-4">
+          {/* Right content - Images and description */}
+          <div className="space-y-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {images.slice(0, 2).map((image, index) => (
                 <Card key={index} className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                   <CardContent className="p-0">
-                    <div className="h-32 overflow-hidden">
+                    <div className="h-48 overflow-hidden">
                       <img
                         src={image.src}
                         alt={image.alt}
@@ -119,32 +116,30 @@ const IndustriesSection = () => {
                 </Card>
               ))}
             </div>
-            
-            {/* One long image below */}
-            <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-0">
-                <div className="h-32 overflow-hidden">
-                  <img
-                    src={images[2].src}
-                    alt={images[2].alt}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-              </CardContent>
-            </Card>
-            
-            {/* Another long image at the bottom */}
-            <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-0">
-                <div className="h-32 overflow-hidden">
-                  <img
-                    src={images[0].src}
-                    alt={images[0].alt}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-              </CardContent>
-            </Card>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-0">
+                  <div className="h-48 overflow-hidden">
+                    <img
+                      src={images[2].src}
+                      alt={images[2].alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-0">
+                  <div className="h-48 overflow-hidden">
+                    <img
+                      src={images[0].src}
+                      alt={images[0].alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
 
@@ -164,14 +159,13 @@ const IndustriesSection = () => {
               <Button 
                 variant="outline" 
                 className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-                onClick={() => navigate('/industries')}
               >
                 View Partners
               </Button>
             </div>
 
             {/* Innovation Hub under Industry Partnerships */}
-            <div className="text-left mt-16">
+            <div className="text-left">
               <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
               <p className="text-muted-foreground mb-6 font-sarabun">
                 Our dedicated research and development center focuses on emerging technologies and 
@@ -180,7 +174,6 @@ const IndustriesSection = () => {
               <Button 
                 variant="outline" 
                 className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-                onClick={() => navigate('/labs')}
               >
                 Explore Innovation
               </Button>
