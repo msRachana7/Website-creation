@@ -16,25 +16,20 @@ const Labs = () => {
       <Navigation />
       
       {/* Top Two-Column Layout (No Image) */}
-      <div className="pt-24 pb-16">
+      <div className="pt-24 pb-16 bg-mid-purple/20">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              {/* Left Column */}
-              <div className="space-y-6 bg-mid-purple/10 p-6 rounded-lg">
+            <div className="grid lg:grid-cols-1 gap-12 items-center">
+              {/* Full Width Content */}
+              <div className="space-y-6">
                 <h1 className="text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
                   {cmsContent.labs.hero.title}
                 </h1>
                 
-                <p className="text-lg text-gray-700 leading-relaxed font-sarabun">
+                <p className="text-lg text-gray-700 leading-relaxed font-sarabun w-full">
                   {cmsContent.labs.hero.description}
                 </p>
                 
-              </div>
-              
-              {/* Right Column - Empty/Whitespace */}
-              <div className="hidden lg:block">
-                <div className="h-64"></div>
               </div>
             </div>
           </div>
@@ -90,12 +85,10 @@ const Labs = () => {
       <section className="py-20 bg-greyish-purple" id="data-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
+            
             <div className="grid lg:grid-cols-2 gap-12 items-start">
-              {/* Left Column - Abstract Image with Title */}
+              {/* Left Column - Abstract Image */}
               <div className="space-y-4">
-                <h2 className="text-3xl font-bold text-navy-blue font-sarabun">
-                  {cmsContent.labs.dataLabs.title}
-                </h2>
                 <div className="flex justify-center">
                   <img 
                     src={dataPipelinesImage} 
@@ -106,20 +99,25 @@ const Labs = () => {
               </div>
               {/* Right Column - Project List */}
               <div className="space-y-8">
-                {cmsContent.labs.dataLabs.projects.map((project, index) => (
-                  <div key={index} className="space-y-3">
-                    <h3 className="text-xl font-bold text-mid-purple font-sarabun">
-                      {project.name}
-                    </h3>
-                    <h4 className="text-lg font-semibold text-navy-blue font-sarabun">
-                      {project.title}
-                    </h4>
-                    <p className="text-gray-700 leading-relaxed font-sarabun">
-                      {project.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
+                <h2 className="text-3xl font-bold text-navy-blue font-sarabun">
+                  {cmsContent.labs.dataLabs.title}
+                </h2>
+                <div className="mt-12">
+                  {cmsContent.labs.dataLabs.projects.map((project, index) => (
+                    <div key={index} className="space-y-3">
+                      <h3 className="text-xl font-bold text-mid-purple font-sarabun">
+                        {project.name}
+                      </h3>
+                      <h4 className="text-lg font-semibold text-navy-blue font-sarabun">
+                        {project.title}
+                      </h4>
+                      <p className="text-gray-700 leading-relaxed font-sarabun">
+                        {project.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+               </div>
             </div>
           </div>
         </div>
