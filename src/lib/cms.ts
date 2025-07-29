@@ -35,6 +35,15 @@ export const cmsContent = {
         features: ["Custom Applications", "API Development", "Data Solutions"]
       }
     ],
+    images: {
+      strategy: "@/assets/service-strategy-abstract.jpg",
+      delivery: "@/assets/service-delivery-abstract.jpg",
+      managed: "@/assets/service-managed-abstract.jpg",
+      product: "@/assets/service-product-abstract.jpg",
+      cloudDashboard: "@/assets/service-cloud-dashboard.jpg",
+      integration: "@/assets/service-integration.jpg",
+      crmAnalytics: "@/assets/service-crm-analytics.jpg"
+    },
     detailed: {
       title: "Leverage our END to END experience gained across the years delivering many complex programs across the clouds to blueprint your strategic programs",
       subtitle: "Right from 'what to do', 'when to do' and 'how to do'",
@@ -45,19 +54,21 @@ export const cmsContent = {
       description2: "Integrate your Salesforce-based systems with customer-facing and back-office systems to deliver superior customer experience across all channels."
     }
   },
-  team: {
-    title: "Creative, Advisory & Collaborative",
-    description1: "Our team brings together diverse expertise in strategy, technology, and innovation to drive meaningful transformation for your business.",
-    description2: "We believe in the power of collaboration, combining our deep industry knowledge with your unique business context to create solutions that truly amplify outcomes.",
-    features: ["Innovation-Driven", "Results-Focused", "Client-Centric"]
-  },
   tagline: {
     text: "amplify the outcomes"
   },
   industries: {
     title: "Industry Expertise",
     subtitle: "Empowering global sectors with innovative solutions",
-    description: "We serve diverse industries with specialized solutions tailored to meet unique sector challenges and regulatory requirements."
+    description: "We serve diverse industries with specialized solutions tailored to meet unique sector challenges and regulatory requirements.",
+    images: {
+      collaboration: "@/assets/industries-collaboration-abstract.jpg",
+      technology: "@/assets/industries-technology.jpg",
+      transformation: "@/assets/industries-transformation-abstract.jpg",
+      analytics: "@/assets/industry-analytics-dashboard.jpg",
+      serverInfrastructure: "@/assets/industry-server-infrastructure.jpg",
+      innovationNetwork: "@/assets/industry-innovation-network.jpg"
+    }
   },
   labs: {
     title: "Labs & Incubation",
@@ -99,6 +110,26 @@ export const cmsContent = {
           description: "Comprehensive testing framework that ensures data integrity, validates analytical models, and maintains high-quality data pipelines for reliable business intelligence."
         }
       ]
+    },
+    images: {
+      crmDashboard: "@/assets/crm-abstract-dashboard.jpg",
+      dataPipelines: "@/assets/data-pipelines-abstract.jpg",
+      agentic: "@/assets/labs-agentic-ai.jpg",
+      pharmasales: "@/assets/labs-pharmasales.jpg",
+      supplychain: "@/assets/labs-supplychain.jpg",
+      testbelt: "@/assets/labs-testbelt.jpg",
+      visionbench: "@/assets/labs-visionbench.jpg"
+    }
+  },
+  team: {
+    title: "Creative, Advisory & Collaborative",
+    description1: "Our team brings together diverse expertise in strategy, technology, and innovation to drive meaningful transformation for your business.",
+    description2: "We believe in the power of collaboration, combining our deep industry knowledge with your unique business context to create solutions that truly amplify outcomes.",
+    features: ["Innovation-Driven", "Results-Focused", "Client-Centric"],
+    images: {
+      teamCollaboration: "@/assets/team-collaboration-abstract.jpg",
+      teamDiverse: "@/assets/team-collaboration-diverse.jpg",
+      teamMain: "@/assets/team-collaboration.jpg"
     }
   }
 };

@@ -36,7 +36,7 @@ const ServicesSection = () => {
   const deliveryServices = cmsContent.services.detailed.deliveryServices;
 
   return (
-    <section className="py-20 bg-muted/30">
+    <section className="py-28 bg-muted/30">
       <div className="container mx-auto px-6">
         {/* Service Cards Grid */}
         <div className="mb-20">

@@ -5,6 +5,7 @@ const TeamSection = () => {
   return (
     <section className="py-20 bg-background">
       <div className="container mx-auto px-6">
+        <div className="py-8"></div>
         <div className="flex flex-col lg:flex-row items-center gap-16">
           {/* Image */}
           <div className="lg:w-1/2">

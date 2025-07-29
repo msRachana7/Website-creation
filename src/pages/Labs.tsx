@@ -11,7 +11,7 @@ const Labs = () => {
 
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-muted/30">
       <Navigation />
       
       {/* Top Two-Column Layout (No Image) */}
@@ -48,7 +48,7 @@ const Labs = () => {
       </div>
 
       {/* CRM Labs Section */}
-      <section className="py-20 bg-white" id="crm-labs">
+      <section className="py-20 bg-muted/50" id="crm-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             {/* Title - Left Aligned */}
@@ -88,7 +88,7 @@ const Labs = () => {
       </section>
 
       {/* Data Labs Section */}
-      <section className="py-20 bg-indigo-50" id="data-labs">
+      <section className="py-20 bg-greyish-purple" id="data-labs">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             {/* Title - Right Aligned */}

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { 
   Phone, 
   Building, 
@@ -24,6 +24,18 @@ import analyticsDashboardImg from "@/assets/industry-analytics-dashboard.jpg";
 const Industries = () => {
   const [selectedIndustry, setSelectedIndustry] = useState('Financial Services');
 
+  // Listen for navigation events
+  useEffect(() => {
+    const handleSelectIndustry = (event: CustomEvent) => {
+      setSelectedIndustry(event.detail);
+    };
+
+    window.addEventListener('selectIndustry', handleSelectIndustry as EventListener);
+    return () => {
+      window.removeEventListener('selectIndustry', handleSelectIndustry as EventListener);
+    };
+  }, []);
+
   const industries = [
     { name: 'Telecommunications', icon: Phone },
     { name: 'Public Sector', icon: Building },
@@ -38,7 +50,7 @@ const Industries = () => {
   const selectedIndustryData = industries.find(industry => industry.name === selectedIndustry);
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-muted/30">
       <Navigation />
       
       {/* Top Spacing */}
@@ -101,15 +113,6 @@ const Industries = () => {
                   </p>
 
                   {/* Learn More Button */}
-                  <div className="pt-4">
-                    <Button 
-                      variant="outline" 
-                      className="group bg-white border-2 border-bright-purple text-bright-purple hover:bg-bright-purple/10 transition-all duration-300 font-sarabun font-medium px-6 py-2"
-                    >
-                      LEARN MORE
-                      <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
-                  </div>
                 </div>
               )}
             </div>
@@ -119,8 +122,8 @@ const Industries = () => {
         {/* Full-Width Sections with Alternating Layout */}
         <div className="space-y-0">
           
-          {/* Industry List Section - White Background, Left Text / Right Image */}
-          <section className="py-16 bg-white">
+          {/* Industry List Section - Light Grey Background, Left Text / Right Image */}
+          <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
@@ -167,7 +170,7 @@ const Industries = () => {
           </section>
 
           {/* Technology Partners Section - Greyish Purple Background, Right Text / Left Image */}
-          <section className="py-16 bg-greyish-purple">
+          <section className="py-20 bg-greyish-purple">
             <div className="container mx-auto px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Image */}
@@ -213,8 +216,8 @@ const Industries = () => {
             </div>
           </section>
 
-          {/* Industry Partners Section - White Background, Left Text / Right Image */}
-          <section className="py-16 bg-white">
+          {/* Industry Partners Section - Light Grey Background, Left Text / Right Image */}
+          <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
@@ -261,7 +264,7 @@ const Industries = () => {
           </section>
 
           {/* Customer Snippets Section - Greyish Purple Background */}
-          <section className="py-16 bg-greyish-purple">
+          <section className="py-20 bg-greyish-purple">
             <div className="container mx-auto px-6">
               <h2 className="text-2xl lg:text-3xl font-bold text-bright-purple mb-8 font-sarabun">
                 Customer Snippets
@@ -289,8 +292,8 @@ const Industries = () => {
             </div>
           </section>
 
-          {/* Thought Leadership / Blogs Section - White Background */}
-          <section className="py-16 bg-white">
+          {/* Thought Leadership / Blogs Section - Light Grey Background */}
+          <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
               <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple mb-8 font-sarabun">
                 Thought Leadership / Blogs

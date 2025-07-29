@@ -55,7 +55,7 @@ const IndustriesSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-background">
+    <section className="py-28 bg-background">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
@@ -97,13 +97,6 @@ const IndustriesSection = () => {
                 </div>
               ))}
             </div>
-            <Button 
-              className="w-full mt-8 bg-mid-purple hover:bg-mid-purple/90 text-white border-none font-sarabun"
-              size="lg"
-            >
-              Explore All Industries
-              <ArrowRight className="w-4 h-4 ml-2" />
-            </Button>
           </div>
 
           {/* Right content - Images and description */}
@@ -123,51 +116,72 @@ const IndustriesSection = () => {
                 </Card>
               ))}
             </div>
-            <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-0">
-                <div className="h-64 overflow-hidden">
-                  <img
-                    src={images[2].src}
-                    alt={images[2].alt}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-              </CardContent>
-            </Card>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-0">
+                  <div className="h-48 overflow-hidden">
+                    <img
+                      src={images[2].src}
+                      alt={images[2].alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+              <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
+                <CardContent className="p-0">
+                  <div className="h-48 overflow-hidden">
+                    <img
+                      src={images[0].src}
+                      alt={images[0].alt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
 
-        {/* Bottom sections with left/right alignment */}
+        <div className="py-8"></div>
+
+        {/* Bottom sections - restructured */}
         <div className="grid lg:grid-cols-2 gap-16 mt-20">
-          {/* Left aligned section */}
-          <div className="text-left">
-            <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
-            <p className="text-muted-foreground mb-6 font-sarabun">
-              We collaborate with industry leaders to create solutions that address sector-specific challenges 
-              and opportunities in the digital economy.
-            </p>
-            <Button 
-              variant="outline" 
-              className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-            >
-              View Partners
-            </Button>
+          {/* Left side - stacked sections */}
+          <div className="space-y-12">
+            {/* Industry Partnerships */}
+            <div className="text-left">
+              <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Industry Partnerships</h3>
+              <p className="text-muted-foreground mb-6 font-sarabun">
+                We collaborate with industry leaders to create solutions that address sector-specific challenges 
+                and opportunities in the digital economy.
+              </p>
+              <Button 
+                variant="outline" 
+                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
+              >
+                View Partners
+              </Button>
+            </div>
+
+            {/* Innovation Hub under Industry Partnerships */}
+            <div className="text-left">
+              <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
+              <p className="text-muted-foreground mb-6 font-sarabun">
+                Our dedicated research and development center focuses on emerging technologies and 
+                cross-industry innovation patterns.
+              </p>
+              <Button 
+                variant="outline" 
+                className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
+              >
+                Explore Innovation
+              </Button>
+            </div>
           </div>
 
-          {/* Right aligned section */}
-          <div className="text-right">
-            <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
-            <p className="text-muted-foreground mb-6 font-sarabun">
-              Our dedicated research and development center focuses on emerging technologies and 
-              cross-industry innovation patterns.
-            </p>
-            <Button 
-              variant="outline" 
-              className="border-mid-purple text-mid-purple hover:bg-mid-purple hover:text-white font-sarabun"
-            >
-              Learn More
-            </Button>
-          </div>
+          {/* Right side - empty for balance */}
+          <div></div>
         </div>
       </div>
     </section>

@@ -21,7 +21,7 @@ const TaglineSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-gradient-accent">
+    <section className="py-28 bg-gradient-accent">
       <div className="container mx-auto px-6">
         {/* Main Tagline */}
         <div className="text-center mb-16">

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { 
   Users, 
   Database, 
@@ -18,6 +18,18 @@ import crmAnalyticsImg from "@/assets/service-crm-analytics.jpg";
 
 const Services = () => {
   const [selectedService, setSelectedService] = useState('CRM Applications');
+
+  // Listen for navigation events
+  useEffect(() => {
+    const handleSelectService = (event: CustomEvent) => {
+      setSelectedService(event.detail);
+    };
+
+    window.addEventListener('selectService', handleSelectService as EventListener);
+    return () => {
+      window.removeEventListener('selectService', handleSelectService as EventListener);
+    };
+  }, []);
 
   const services = [
     {
@@ -55,7 +67,7 @@ const Services = () => {
   const selectedServiceData = services.find(service => service.name === selectedService);
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-muted/30">
       <Navigation />
       
       {/* Top Spacing */}
@@ -126,16 +138,6 @@ const Services = () => {
                     {selectedServiceData.description}
                   </p>
 
-                  {/* Learn More Button */}
-                  <div className="pt-4">
-                    <Button 
-                      variant="outline" 
-                      className="group bg-white border-2 border-mid-purple text-mid-purple hover:bg-bright-purple/10 transition-all duration-300 font-sarabun font-medium px-6 py-2"
-                    >
-                      LEARN MORE
-                      <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
-                  </div>
                 </div>
               )}
             </div>
@@ -145,8 +147,8 @@ const Services = () => {
         {/* Full-Width Sections with Alternating Layout */}
         <div className="space-y-0">
           
-          {/* Practices & Services Section - White Background, Left Text / Right Image */}
-          <section className="py-16 bg-white">
+          {/* Practices & Services Section - Light Grey Background, Left Text / Right Image */}
+          <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
@@ -193,7 +195,7 @@ const Services = () => {
           </section>
 
           {/* Partners Section - Greyish Purple Background, Right Text / Left Image */}
-          <section className="py-16 bg-greyish-purple">
+          <section className="py-20 bg-greyish-purple">
             <div className="container mx-auto px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Image */}
@@ -239,8 +241,8 @@ const Services = () => {
             </div>
           </section>
 
-          {/* Customer Snippets Section - White Background */}
-          <section className="py-16 bg-white">
+          {/* Customer Snippets Section - Light Grey Background */}
+          <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
               <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple mb-8 font-sarabun">
                 Customer Snippets

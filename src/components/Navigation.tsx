@@ -49,14 +49,49 @@ const Navigation = () => {
     if (parentItem === 'Industries') {
       if (location.pathname !== '/industries') {
         navigate('/industries');
-        // Wait for navigation then scroll
+        // Wait for navigation then handle industry selection
         setTimeout(() => {
+          // Set selected industry in Industries page and scroll
+          const industryMap: { [key: string]: string } = {
+            'Telecommunications': 'Telecommunications',
+            'Public Sector': 'Public Sector',
+            'Financial Services': 'Financial Services',
+            'Manufacturing': 'Manufacturing',
+            'Retail & Commerce': 'Retail & Commerce',
+            'Pharmaceuticals & Life Sciences': 'Pharmaceuticals & Life Sciences',
+            'Engineering': 'Engineering',
+            'Services': 'Services'
+          };
+          
+          const targetIndustry = industryMap[dropdownItem];
+          if (targetIndustry) {
+            // Trigger industry selection by dispatching a custom event
+            window.dispatchEvent(new CustomEvent('selectIndustry', { detail: targetIndustry }));
+          }
+          
           const element = document.getElementById('industry-selector');
           if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
           }
         }, 100);
       } else {
+        // Same page navigation
+        const industryMap: { [key: string]: string } = {
+          'Telecommunications': 'Telecommunications',
+          'Public Sector': 'Public Sector',
+          'Financial Services': 'Financial Services',
+          'Manufacturing': 'Manufacturing',
+          'Retail & Commerce': 'Retail & Commerce',
+          'Pharmaceuticals & Life Sciences': 'Pharmaceuticals & Life Sciences',
+          'Engineering': 'Engineering',
+          'Services': 'Services'
+        };
+        
+        const targetIndustry = industryMap[dropdownItem];
+        if (targetIndustry) {
+          window.dispatchEvent(new CustomEvent('selectIndustry', { detail: targetIndustry }));
+        }
+        
         const element = document.getElementById('industry-selector');
         if (element) {
           element.scrollIntoView({ behavior: 'smooth' });
@@ -66,12 +101,39 @@ const Navigation = () => {
       if (location.pathname !== '/services') {
         navigate('/services');
         setTimeout(() => {
+          // Map dropdown items to service names
+          const serviceMap: { [key: string]: string } = {
+            'CRM Applications': 'CRM Applications',
+            'Data, DevOps & AI': 'Data, DevOps & AI',
+            'Enterprise Integration': 'Enterprise Integration',
+            'Digital Experience': 'Digital Experience',
+            'Marketing': 'Marketing'
+          };
+          
+          const targetService = serviceMap[dropdownItem];
+          if (targetService) {
+            window.dispatchEvent(new CustomEvent('selectService', { detail: targetService }));
+          }
+          
           const element = document.getElementById('service-selector');
           if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
           }
         }, 100);
       } else {
+        const serviceMap: { [key: string]: string } = {
+          'CRM Applications': 'CRM Applications',
+          'Data, DevOps & AI': 'Data, DevOps & AI',
+          'Enterprise Integration': 'Enterprise Integration',
+          'Digital Experience': 'Digital Experience',
+          'Marketing': 'Marketing'
+        };
+        
+        const targetService = serviceMap[dropdownItem];
+        if (targetService) {
+          window.dispatchEvent(new CustomEvent('selectService', { detail: targetService }));
+        }
+        
         const element = document.getElementById('service-selector');
         if (element) {
           element.scrollIntoView({ behavior: 'smooth' });
