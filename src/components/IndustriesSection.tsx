@@ -143,10 +143,8 @@ const IndustriesSection = () => {
           </div>
         </div>
 
-        <div className="py-8"></div>
-
         {/* Bottom sections - restructured */}
-        <div className="grid lg:grid-cols-2 gap-16 mt-20">
+        <div className="grid lg:grid-cols-2 gap-16 mt-8">
           {/* Left side - stacked sections */}
           <div className="space-y-12">
             {/* Industry Partnerships */}
@@ -164,8 +162,8 @@ const IndustriesSection = () => {
               </Button>
             </div>
 
-            {/* Innovation Hub under Industry Partnerships */}
-            <div className="text-left">
+            {/* Innovation Hub under Industry Partnerships with added gap */}
+            <div className="text-left mt-12">
               <h3 className="text-2xl font-bold text-foreground mb-6 font-sarabun">Innovation Hub</h3>
               <p className="text-muted-foreground mb-6 font-sarabun">
                 Our dedicated research and development center focuses on emerging technologies and 

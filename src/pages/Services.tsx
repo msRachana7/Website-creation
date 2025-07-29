@@ -244,10 +244,10 @@ const Services = () => {
           {/* Customer Snippets Section - Light Grey Background */}
           <section className="py-20 bg-muted/50">
             <div className="container mx-auto px-6">
-              <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple mb-8 font-sarabun">
+              <h2 className="text-2xl lg:text-3xl font-bold text-mid-purple mb-8 font-sarabun text-center">
                 Customer Snippets
               </h2>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
                 <div className="bg-white rounded-lg p-6 border border-mid-purple/20 shadow-sm">
                   <p className="text-brand-black italic mb-4 font-sarabun">
                     "The CRM implementation streamlined our sales process and increased conversion rates by 35% within the first quarter."
@@ -272,6 +272,21 @@ const Services = () => {
 
         </div>
       </div>
+      
+      {/* Contact Us Section */}
+      <section className="py-16 bg-deep-indigo text-white">
+        <div className="container mx-auto px-6 text-center">
+          <h2 className="text-2xl lg:text-3xl font-bold mb-6 font-sarabun">Contact Us</h2>
+          <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto font-sarabun">
+            Ready to enhance your business with our expert services? Connect with our team today.
+          </p>
+          <div className="space-y-4 text-white/80 font-sarabun">
+            <p>info@alphaleo.com</p>
+            <p>+61 (0) 123 456 789</p>
+            <p>Australia | India | Global</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };

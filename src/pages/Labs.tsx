@@ -126,6 +126,21 @@ const Labs = () => {
           </div>
         </div>
       </section>
+      
+      {/* Contact Us Section */}
+      <section className="py-16 bg-deep-indigo text-white">
+        <div className="container mx-auto px-6 text-center">
+          <h2 className="text-2xl lg:text-3xl font-bold mb-6 font-sarabun">Contact Us</h2>
+          <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto font-sarabun">
+            Interested in our innovation labs? Let's discuss how we can accelerate your projects.
+          </p>
+          <div className="space-y-4 text-white/80 font-sarabun">
+            <p>info@alphaleo.com</p>
+            <p>+61 (0) 123 456 789</p>
+            <p>Australia | India | Global</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
