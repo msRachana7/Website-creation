@@ -159,13 +159,20 @@ const Navigation = () => {
     }
   };
 
+  const isHomePage = location.pathname === '/';
+  const navBgClass = isHomePage ? 'bg-background/95' : 'bg-deep-indigo/95';
+
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border`}>
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="/" className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent cursor-pointer">
+            <a href="/" className={`text-2xl font-bold cursor-pointer ${
+              isHomePage 
+                ? 'bg-gradient-primary bg-clip-text text-transparent' 
+                : 'text-golden-yellow'
+            }`}>
               Alphaleo
             </a>
           </div>
@@ -187,7 +194,11 @@ const Navigation = () => {
               >
                 <a
                   href={item.href}
-                  className="flex items-center text-foreground hover:text-accent transition-colors duration-200 font-medium"
+                  className={`flex items-center transition-colors duration-200 font-medium ${
+                    isHomePage 
+                      ? 'text-foreground hover:text-accent' 
+                      : 'text-white hover:text-golden-yellow'
+                  }`}
                 >
                   {item.name}
                   {item.dropdown && (
@@ -219,7 +230,11 @@ const Navigation = () => {
           <div className="md:hidden">
             <button
               type="button"
-              className="inline-flex items-center justify-center p-2 rounded-md text-foreground hover:text-accent hover:bg-accent/10 transition-colors duration-200"
+              className={`inline-flex items-center justify-center p-2 rounded-md transition-colors duration-200 ${
+                isHomePage 
+                  ? 'text-foreground hover:text-accent hover:bg-accent/10' 
+                  : 'text-white hover:text-golden-yellow hover:bg-white/10'
+              }`}
             >
               <span className="sr-only">Open main menu</span>
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

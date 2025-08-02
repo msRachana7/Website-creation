@@ -11,6 +11,13 @@ const IndustriesSection = () => {
 
   const handleIndustryClick = () => {
     navigate('/industries');
+    // Scroll to the industry selector section after navigation
+    setTimeout(() => {
+      const element = document.getElementById('industry-selector');
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 100);
   };
   const industries = [
     {
