@@ -11,17 +11,29 @@ const IndustriesSection = () => {
   const navigate = useNavigate();
 
   const handleIndustryClick = (industryName: string) => {
+    // Check if Technology should go to services instead of industries
+    if (industryName === 'Technology') {
+      navigate('/services');
+      setTimeout(() => {
+        window.dispatchEvent(new CustomEvent('selectService', { detail: 'Data, DevOps & AI' }));
+        const element = document.getElementById('service-selector');
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }, 100);
+      return;
+    }
+
     navigate('/industries');
     // Scroll to the industry selector section after navigation and select the industry
     setTimeout(() => {
       // Map the display names to the exact industry names used in Industries page
       const industryMap: { [key: string]: string } = {
         'Financial Services': 'Financial Services',
-        'Healthcare': 'Pharmaceuticals & Life Sciences', // Map to the closest match
-        'Technology': 'Services', // Map to Services as it's the closest technology-related option
+        'Healthcare': 'Pharmaceuticals & Life Sciences',
         'Manufacturing': 'Manufacturing',
         'Retail': 'Retail & Commerce',
-        'Energy': 'Engineering' // Map to Engineering as closest infrastructure-related option
+        'Energy': 'Engineering'
       };
       
       const targetIndustry = industryMap[industryName];

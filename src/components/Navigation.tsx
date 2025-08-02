@@ -1,11 +1,40 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
 
 const Navigation = () => {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (location.pathname === '/') {
+        // Find the "Amplify Outcomes" section and check if we've scrolled past it
+        const amplifySection = document.querySelector('h2:contains("Amplify Outcomes")') || 
+                             document.querySelector('[data-section="amplify-outcomes"]') ||
+                             document.querySelector('section:nth-child(4)'); // Fallback to 4th section
+        
+        if (amplifySection) {
+          const sectionBottom = amplifySection.getBoundingClientRect().bottom;
+          setScrolled(sectionBottom < 0);
+        } else {
+          // Fallback: check if scrolled past 800px
+          setScrolled(window.scrollY > 800);
+        }
+      }
+    };
+
+    if (location.pathname === '/') {
+      window.addEventListener('scroll', handleScroll);
+      handleScroll(); // Check initial state
+    } else {
+      setScrolled(false);
+    }
+
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [location.pathname]);
 
   const menuItems = [
     { name: 'Home', href: '/' },
@@ -160,7 +189,9 @@ const Navigation = () => {
   };
 
   const isHomePage = location.pathname === '/';
-  const navBgClass = isHomePage ? 'bg-background/95' : 'bg-deep-indigo/95';
+  const navBgClass = isHomePage 
+    ? (scrolled ? 'bg-deep-indigo/95' : 'bg-background/95')
+    : 'bg-deep-indigo/95';
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border`}>
@@ -170,7 +201,7 @@ const Navigation = () => {
           <div className="flex-shrink-0">
             <a href="/" className={`text-2xl font-bold cursor-pointer ${
               isHomePage 
-                ? 'bg-gradient-primary bg-clip-text text-transparent' 
+                ? (scrolled ? 'text-golden-yellow' : 'bg-gradient-primary bg-clip-text text-transparent')
                 : 'text-golden-yellow'
             }`}>
               Alphaleo
@@ -196,7 +227,7 @@ const Navigation = () => {
                   href={item.href}
                   className={`flex items-center transition-colors duration-200 font-medium ${
                     isHomePage 
-                      ? 'text-foreground hover:text-accent' 
+                      ? (scrolled ? 'text-white hover:text-golden-yellow' : 'text-foreground hover:text-accent')
                       : 'text-white hover:text-golden-yellow'
                   }`}
                 >
@@ -232,7 +263,7 @@ const Navigation = () => {
               type="button"
               className={`inline-flex items-center justify-center p-2 rounded-md transition-colors duration-200 ${
                 isHomePage 
-                  ? 'text-foreground hover:text-accent hover:bg-accent/10' 
+                  ? (scrolled ? 'text-white hover:text-golden-yellow hover:bg-white/10' : 'text-foreground hover:text-accent hover:bg-accent/10')
                   : 'text-white hover:text-golden-yellow hover:bg-white/10'
               }`}
             >
