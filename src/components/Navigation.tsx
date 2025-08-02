@@ -11,10 +11,16 @@ const Navigation = () => {
   useEffect(() => {
     const handleScroll = () => {
       if (location.pathname === '/') {
-        // Find the "Amplify Outcomes" section and check if we've scrolled past it
-        const amplifySection = document.querySelector('h2:contains("Amplify Outcomes")') || 
-                             document.querySelector('[data-section="amplify-outcomes"]') ||
-                             document.querySelector('section:nth-child(4)'); // Fallback to 4th section
+        // Find the "Amplify Outcomes" section by searching through h2 elements
+        const h2Elements = document.querySelectorAll('h2');
+        let amplifySection = null;
+        
+        for (const h2 of h2Elements) {
+          if (h2.textContent?.includes('Amplify Outcomes')) {
+            amplifySection = h2;
+            break;
+          }
+        }
         
         if (amplifySection) {
           const sectionBottom = amplifySection.getBoundingClientRect().bottom;
