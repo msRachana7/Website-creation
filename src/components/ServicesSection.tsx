@@ -11,7 +11,7 @@ const ServicesSection = () => {
 
   const handleServiceClick = (serviceTitle: string) => {
     navigate('/services');
-    // Dispatch custom event to select specific service tab
+    // Dispatch custom event to select specific service tab and scroll to top of services
     setTimeout(() => {
       // Map service titles to match what's available on services page
       const serviceMap: { [key: string]: string } = {
@@ -25,6 +25,12 @@ const ServicesSection = () => {
       window.dispatchEvent(new CustomEvent('selectService', { 
         detail: targetService 
       }));
+      
+      // Scroll to top of services section
+      const element = document.getElementById('service-selector');
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
     }, 100);
   };
   const serviceCards = [
@@ -65,7 +71,7 @@ const ServicesSection = () => {
             {cmsContent.services.title}
           </h2>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {serviceCards.map((service, index) => (
               <div 
                 key={index}
@@ -105,7 +111,7 @@ const ServicesSection = () => {
         </div>
 
         {/* Detailed Services Section */}
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div>
             <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6 leading-tight font-sarabun">
@@ -117,8 +123,8 @@ const ServicesSection = () => {
           </div>
 
           {/* Right Card */}
-          <div className="bg-card rounded-2xl p-8 shadow-brand border border-border">
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-card rounded-2xl p-8 shadow-brand border border-border">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Left Side of Card */}
               <div>
                 <h4 className="text-xl font-bold text-accent mb-6 font-sarabun">

@@ -11,23 +11,23 @@ const Navigation = () => {
   useEffect(() => {
     const handleScroll = () => {
       if (location.pathname === '/') {
-        // Find the "Amplify Outcomes" section by searching through h2 elements
+        // Find the "Creative, Advisory & Collaborative" section by searching through h2 elements
         const h2Elements = document.querySelectorAll('h2');
-        let amplifySection = null;
+        let teamSection = null;
         
         for (const h2 of h2Elements) {
-          if (h2.textContent?.includes('Amplify Outcomes')) {
-            amplifySection = h2;
+          if (h2.textContent?.includes('Creative, Advisory & Collaborative')) {
+            teamSection = h2;
             break;
           }
         }
         
-        if (amplifySection) {
-          const sectionBottom = amplifySection.getBoundingClientRect().bottom;
-          setScrolled(sectionBottom < 0);
+        if (teamSection) {
+          const sectionTop = teamSection.getBoundingClientRect().top;
+          setScrolled(sectionTop < 100); // Switch color before reaching the section
         } else {
-          // Fallback: check if scrolled past 800px
-          setScrolled(window.scrollY > 800);
+          // Fallback: check if scrolled past 600px
+          setScrolled(window.scrollY > 600);
         }
       }
     };
@@ -200,7 +200,7 @@ const Navigation = () => {
     : 'bg-deep-indigo/95';
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border`}>
+    <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border transition-all duration-500 ease-in-out`}>
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -222,11 +222,11 @@ const Navigation = () => {
                 className="relative"
                 onMouseEnter={() => {
                   if (item.dropdown) {
-                    setTimeout(() => setActiveDropdown(item.name), 300);
+                    setActiveDropdown(item.name);
                   }
                 }}
                 onMouseLeave={() => {
-                  setTimeout(() => setActiveDropdown(null), 100);
+                  setTimeout(() => setActiveDropdown(null), 1500); // 1.5 seconds delay
                 }}
               >
                 <a

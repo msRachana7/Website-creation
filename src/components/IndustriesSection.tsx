@@ -185,22 +185,49 @@ const IndustriesSection = () => {
                 We collaborate with industry leaders to create solutions that address sector-specific challenges 
                 and opportunities in the digital economy.
               </p>
-              <div className="flex flex-wrap justify-center gap-8 text-muted-foreground font-sarabun">
-                <div className="flex items-center gap-3">
-                  <Cloud className="w-8 h-8 text-mid-purple" />
-                  <span>Salesforce</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Database className="w-8 h-8 text-mid-purple" />
-                  <span>Data Bricks</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Building2 className="w-8 h-8 text-mid-purple" />
-                  <span>JFrog</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Zap className="w-8 h-8 text-mid-purple" />
-                  <span>HCL Volt MX</span>
+              <div className="relative overflow-hidden">
+                <div className="flex gap-12 animate-scroll">
+                  <img 
+                    src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
+                    alt="Databricks" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
+                    alt="Salesforce" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/29bbcf19-4fae-4a0f-a338-014019048dce.png" 
+                    alt="JFrog" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
+                    alt="HCL Volt MX" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  {/* Duplicate for seamless loop */}
+                  <img 
+                    src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
+                    alt="Databricks" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
+                    alt="Salesforce" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/29bbcf19-4fae-4a0f-a338-014019048dce.png" 
+                    alt="JFrog" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
+                  <img 
+                    src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
+                    alt="HCL Volt MX" 
+                    className="h-16 w-auto object-contain flex-shrink-0"
+                  />
                 </div>
               </div>
             </div>
