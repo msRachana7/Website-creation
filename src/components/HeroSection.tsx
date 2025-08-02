@@ -21,7 +21,7 @@ const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen w-full flex items-center justify-center overflow-hidden">
       {/* Background Image Carousel */}
       <div className="absolute inset-0">
         {heroImages.map((image, index) => (
@@ -42,17 +42,17 @@ const HeroSection = () => {
       </div>
 
       {/* Content Overlay */}
-      <div className="relative z-10 container mx-auto px-6 text-center text-white">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-8 leading-tight font-sarabun">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+        <div className="w-full max-w-4xl mx-auto">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 sm:mb-8 leading-tight font-sarabun">
             {cmsContent.hero.title.part1} <span className="text-golden-yellow">{cmsContent.hero.title.advisors}</span> to Business Outcomes!
           </h1>
           
-          <div className="text-lg md:text-xl lg:text-2xl leading-relaxed mb-12 max-w-3xl mx-auto font-sarabun">
-            <p className="mb-6">
+          <div className="text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed mb-8 sm:mb-12 w-full max-w-3xl mx-auto font-sarabun">
+            <p className="mb-4 sm:mb-6">
               {cmsContent.hero.subtitle}
             </p>
-            <p className="text-golden-yellow font-medium text-base md:text-lg lg:text-xl">
+            <p className="text-golden-yellow font-medium text-sm sm:text-base md:text-lg lg:text-xl">
               {cmsContent.hero.highlight}
             </p>
           </div>

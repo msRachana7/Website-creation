@@ -50,22 +50,23 @@ const Industries = () => {
   const selectedIndustryData = industries.find(industry => industry.name === selectedIndustry);
 
   return (
-    <div className="min-h-screen bg-muted/30">
+    <div className="min-h-screen w-full flex flex-col overflow-x-hidden bg-muted/30">
       <Navigation />
       
       {/* Top Spacing */}
-      <div className="pt-24 pb-16">
+      <main className="flex-1 w-full">
+        <div className="pt-24 pb-16">
         
         {/* Page Title */}
-        <div className="container mx-auto px-6 mb-12">
-          <h1 className="text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
             Industry Expertise
           </h1>
         </div>
 
         {/* Main Section: Two-Column Layout */}
-        <div className="container mx-auto px-6 mb-16" id="industry-selector">
-          <div className="flex flex-col lg:flex-row rounded-lg overflow-hidden shadow-lg max-w-6xl mx-auto" style={{ backgroundColor: 'hsl(var(--light-purple))' }}>
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16" id="industry-selector">
+          <div className="flex flex-col lg:flex-row rounded-lg overflow-hidden shadow-lg w-full max-w-6xl mx-auto" style={{ backgroundColor: 'hsl(var(--light-purple))' }}>
             
             {/* Left Sidebar */}
             <div className="lg:w-80 bg-deep-indigo p-6">
@@ -351,7 +352,8 @@ const Industries = () => {
           </section>
 
         </div>
-      </div>
+        </div>
+      </main>
       
       {/* Contact Us Section */}
       <section className="py-16 bg-deep-indigo text-white">

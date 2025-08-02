@@ -8,13 +8,15 @@ import Footer from '@/components/Footer';
 
 const Index = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen w-full flex flex-col overflow-x-hidden">
       <Navigation />
-      <HeroSection />
-      <TaglineSection />
-      <TeamSection />
-      <IndustriesSection />
-      <ServicesSection />
+      <main className="flex-1 w-full">
+        <HeroSection />
+        <TaglineSection />
+        <TeamSection />
+        <IndustriesSection />
+        <ServicesSection />
+      </main>
       <Footer />
     </div>
   );

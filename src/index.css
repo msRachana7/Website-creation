@@ -129,7 +129,27 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html {
+    font-size: 16px;
+    overflow-x: hidden;
+  }
+
   body {
     @apply bg-background text-foreground font-sarabun;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Responsive typography */
+  @media (max-width: 640px) {
+    html { font-size: 14px; }
+  }
+
+  @media (min-width: 1024px) {
+    html { font-size: 16px; }
+  }
+
+  @media (min-width: 1280px) {
+    html { font-size: 18px; }
   }
 }

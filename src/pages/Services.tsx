@@ -67,15 +67,16 @@ const Services = () => {
   const selectedServiceData = services.find(service => service.name === selectedService);
 
   return (
-    <div className="min-h-screen bg-muted/30">
+    <div className="min-h-screen w-full flex flex-col overflow-x-hidden bg-muted/30">
       <Navigation />
       
       {/* Top Spacing */}
-      <div className="pt-24 pb-16">
+      <main className="flex-1 w-full">
+        <div className="pt-24 pb-16">
         
         {/* Page Title */}
-        <div className="container mx-auto px-6 mb-12">
-          <h1 className="text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
             Service Expertise
           </h1>
         </div>
@@ -263,7 +264,8 @@ const Services = () => {
           </section>
 
         </div>
-      </div>
+        </div>
+      </main>
       
       {/* Contact Us Section */}
       <section className="py-16 bg-deep-indigo text-white">
