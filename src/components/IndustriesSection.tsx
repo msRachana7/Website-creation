@@ -115,7 +115,7 @@ const IndustriesSection = () => {
         </div>
 
         {/* Two-column layout */}
-        <div className="grid lg:grid-cols-2 gap-12 items-start mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start mb-20">
           {/* Left sidebar - Industries list */}
           <div className="bg-gradient-to-br from-deep-indigo to-navy-blue rounded-2xl p-8 shadow-lg">
             <h3 className="text-2xl font-bold text-white mb-8 font-sarabun">Industries We Serve</h3>
@@ -144,11 +144,11 @@ const IndustriesSection = () => {
 
           {/* Right content - Images and description */}
           <div className="space-y-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
               {images.slice(0, 2).map((image, index) => (
                 <Card key={index} className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                   <CardContent className="p-0">
-                    <div className="h-48 overflow-hidden">
+                    <div className="h-32 sm:h-40 lg:h-48 overflow-hidden">
                       <img
                         src={image.src}
                         alt={image.alt}
@@ -162,7 +162,7 @@ const IndustriesSection = () => {
             <div className="flex justify-center">
               <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                 <CardContent className="p-0">
-                  <div className="h-[440px] w-[650px] overflow-hidden">
+                  <div className="h-64 sm:h-80 lg:h-[440px] w-full max-w-[650px] overflow-hidden">
                     <img
                       src={images[2].src}
                       alt={images[2].alt}
@@ -205,7 +205,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-16 w-auto object-contain flex-shrink-0"
+                    className="h-12 w-auto object-contain flex-shrink-0"
                   />
                   {/* Duplicate for seamless loop */}
                   <img 
@@ -226,7 +226,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-16 w-auto object-contain flex-shrink-0"
+                    className="h-12 w-auto object-contain flex-shrink-0"
                   />
                 </div>
               </div>
@@ -239,22 +239,22 @@ const IndustriesSection = () => {
                 Our dedicated research and development center focuses on emerging technologies and 
                 cross-industry innovation patterns.
               </p>
-              <div className="flex justify-center gap-8 text-muted-foreground font-sarabun">
-                <div className="flex items-center gap-3">
-                  <Zap className="w-8 h-8 text-accent" />
-                  <span>AI & Machine Learning Research</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8 text-muted-foreground font-sarabun">
+                <div className="flex items-center gap-3 justify-center sm:justify-start">
+                  <Zap className="w-6 h-6 lg:w-8 lg:h-8 text-accent" />
+                  <span className="text-sm lg:text-base">AI & Machine Learning Research</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <Globe className="w-8 h-8 text-accent" />
-                  <span>Blockchain & Cryptocurrency</span>
+                <div className="flex items-center gap-3 justify-center sm:justify-start">
+                  <Globe className="w-6 h-6 lg:w-8 lg:h-8 text-accent" />
+                  <span className="text-sm lg:text-base">Blockchain & Cryptocurrency</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <Users className="w-8 h-8 text-accent" />
-                  <span>IoT & Edge Computing</span>
+                <div className="flex items-center gap-3 justify-center sm:justify-start">
+                  <Users className="w-6 h-6 lg:w-8 lg:h-8 text-accent" />
+                  <span className="text-sm lg:text-base">IoT & Edge Computing</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <Building2 className="w-8 h-8 text-accent" />
-                  <span>Quantum Computing Initiatives</span>
+                <div className="flex items-center gap-3 justify-center sm:justify-start">
+                  <Building2 className="w-6 h-6 lg:w-8 lg:h-8 text-accent" />
+                  <span className="text-sm lg:text-base">Quantum Computing Initiatives</span>
                 </div>
               </div>
             </div>
