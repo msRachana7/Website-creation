@@ -1,11 +1,17 @@
 import { Building2, Globe, Zap, Users, ArrowRight, Cloud, Database } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
+import { useNavigate } from 'react-router-dom';
 import industriesCollaboration from '@/assets/industries-collaboration-abstract.jpg';
 import industriesTechnology from '@/assets/industries-technology.jpg';
 import industriesTransformation from '@/assets/industries-transformation-abstract.jpg';
 
 const IndustriesSection = () => {
+  const navigate = useNavigate();
+
+  const handleIndustryClick = () => {
+    navigate('/industries');
+  };
   const industries = [
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -82,15 +88,16 @@ const IndustriesSection = () => {
                 <div
                   key={index}
                   className="flex items-center space-x-4 p-4 rounded-lg bg-white/10 hover:bg-white/20 transition-all duration-300 cursor-pointer group"
+                  onClick={handleIndustryClick}
                 >
-                  <div className="text-white group-hover:text-mid-purple transition-colors duration-300">
+                  <div className="text-white group-hover:text-golden-yellow transition-colors duration-300">
                     {industry.icon}
                   </div>
                   <div>
-                    <h4 className="font-semibold text-white group-hover:text-mid-purple transition-colors duration-300 font-sarabun">
+                    <h4 className="font-semibold text-white group-hover:text-golden-yellow transition-colors duration-300 font-sarabun">
                       {industry.name}
                     </h4>
-                    <p className="text-sm text-white/80 group-hover:text-mid-purple/80 transition-colors duration-300 font-sarabun">
+                    <p className="text-sm text-white/80 group-hover:text-golden-yellow/90 transition-colors duration-300 font-sarabun">
                       {industry.description}
                     </p>
                   </div>

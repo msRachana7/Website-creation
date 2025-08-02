@@ -1,11 +1,23 @@
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { cmsContent } from '@/lib/cms';
+import { useNavigate } from 'react-router-dom';
 import serviceStrategy from '@/assets/service-strategy-abstract.jpg';
 import serviceDelivery from '@/assets/service-delivery-abstract.jpg';
 import serviceManaged from '@/assets/service-managed-abstract.jpg';
 import serviceProduct from '@/assets/service-product-abstract.jpg';
 
 const ServicesSection = () => {
+  const navigate = useNavigate();
+
+  const handleServiceClick = (serviceTitle: string) => {
+    navigate('/services');
+    // Dispatch custom event to select specific service tab
+    setTimeout(() => {
+      window.dispatchEvent(new CustomEvent('selectService', { 
+        detail: serviceTitle 
+      }));
+    }, 100);
+  };
   const serviceCards = [
     {
       title: cmsContent.services.cards[0].title,
@@ -48,7 +60,8 @@ const ServicesSection = () => {
             {serviceCards.map((service, index) => (
               <div 
                 key={index}
-                className="group bg-card rounded-xl p-6 shadow-lg hover:shadow-brand transition-all duration-300 hover:-translate-y-2 border border-border"
+                className="group bg-card rounded-xl p-6 shadow-lg hover:shadow-brand transition-all duration-300 hover:-translate-y-2 border border-border cursor-pointer"
+                onClick={() => handleServiceClick(service.title)}
               >
                 <div className="h-48 rounded-lg mb-6 overflow-hidden relative">
                   <img
