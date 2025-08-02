@@ -13,8 +13,17 @@ const ServicesSection = () => {
     navigate('/services');
     // Dispatch custom event to select specific service tab
     setTimeout(() => {
+      // Map service titles to match what's available on services page
+      const serviceMap: { [key: string]: string } = {
+        [cmsContent.services.cards[0].title]: 'CRM Applications',
+        [cmsContent.services.cards[1].title]: 'Data, DevOps & AI', 
+        [cmsContent.services.cards[2].title]: 'Enterprise Integration',
+        [cmsContent.services.cards[3].title]: 'Digital Experience'
+      };
+      
+      const targetService = serviceMap[serviceTitle] || serviceTitle;
       window.dispatchEvent(new CustomEvent('selectService', { 
-        detail: serviceTitle 
+        detail: targetService 
       }));
     }, 100);
   };

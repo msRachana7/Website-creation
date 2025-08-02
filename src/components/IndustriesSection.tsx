@@ -1,3 +1,4 @@
+
 import { Building2, Globe, Zap, Users, ArrowRight, Cloud, Database } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -9,16 +10,32 @@ import industriesTransformation from '@/assets/industries-transformation-abstrac
 const IndustriesSection = () => {
   const navigate = useNavigate();
 
-  const handleIndustryClick = () => {
+  const handleIndustryClick = (industryName: string) => {
     navigate('/industries');
-    // Scroll to the industry selector section after navigation
+    // Scroll to the industry selector section after navigation and select the industry
     setTimeout(() => {
+      // Map the display names to the exact industry names used in Industries page
+      const industryMap: { [key: string]: string } = {
+        'Financial Services': 'Financial Services',
+        'Healthcare': 'Pharmaceuticals & Life Sciences', // Map to the closest match
+        'Technology': 'Services', // Map to Services as it's the closest technology-related option
+        'Manufacturing': 'Manufacturing',
+        'Retail': 'Retail & Commerce',
+        'Energy': 'Engineering' // Map to Engineering as closest infrastructure-related option
+      };
+      
+      const targetIndustry = industryMap[industryName];
+      if (targetIndustry) {
+        window.dispatchEvent(new CustomEvent('selectIndustry', { detail: targetIndustry }));
+      }
+      
       const element = document.getElementById('industry-selector');
       if (element) {
         element.scrollIntoView({ behavior: 'smooth' });
       }
     }, 100);
   };
+
   const industries = [
     {
       icon: <Building2 className="w-6 h-6" />,
@@ -95,7 +112,7 @@ const IndustriesSection = () => {
                 <div
                   key={index}
                   className="flex items-center space-x-4 p-4 rounded-lg bg-white/10 hover:bg-white/20 transition-all duration-300 cursor-pointer group"
-                  onClick={handleIndustryClick}
+                  onClick={() => handleIndustryClick(industry.name)}
                 >
                   <div className="text-white group-hover:text-golden-yellow transition-colors duration-300">
                     {industry.icon}
