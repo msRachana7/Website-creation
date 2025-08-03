@@ -196,8 +196,8 @@ const Navigation = () => {
 
   const isHomePage = location.pathname === '/';
   const navBgClass = isHomePage 
-    ? (scrolled ? 'bg-[#2D1B69]/95' : 'bg-background/95')
-    : 'bg-[#2D1B69]/95';
+    ? (scrolled ? 'bg-[#10054C]/95' : 'bg-background/95')
+    : 'bg-[#10054C]/95';
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border transition-all duration-500 ease-in-out`}>
@@ -209,7 +209,7 @@ const Navigation = () => {
               <img 
                 src={isHomePage && !scrolled ? "/lovable-uploads/59d382d7-7356-41c6-8cbd-21a086fb6226.png" : "/lovable-uploads/fd28eae5-4b8c-4345-bd0c-13c3c637d107.png"}
                 alt="Alphaleo Logo" 
-                className="h-12 w-auto transition-all duration-500 ease-in-out"
+                className="h-12 w-auto transition-all duration-700 ease-in-out opacity-100"
               />
             </a>
           </div>
