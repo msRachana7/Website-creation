@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { cmsContent } from '@/lib/cms';
+import { homeCMS } from '@/cms/home';
 import heroBusiness from '@/assets/hero-business-abstract.jpg';
 import heroCollaboration from '@/assets/hero-collaboration-abstract.jpg';
 import heroTechnology from '@/assets/hero-technology.jpg';
@@ -45,15 +45,15 @@ const HeroSection = () => {
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <div className="w-full max-w-4xl mx-auto">
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 sm:mb-8 leading-tight font-sarabun">
-            {cmsContent.hero.title.part1} <span className="text-golden-yellow">{cmsContent.hero.title.advisors}</span> to Business Outcomes!
+            {homeCMS.hero.title.part1} <span className="text-golden-yellow">{homeCMS.hero.title.advisors}</span> to Business Outcomes!
           </h1>
           
           <div className="text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed mb-8 sm:mb-12 w-full max-w-3xl mx-auto font-sarabun">
             <p className="mb-4 sm:mb-6">
-              {cmsContent.hero.subtitle}
+              {homeCMS.hero.subtitle}
             </p>
             <p className="text-golden-yellow font-medium text-sm sm:text-base md:text-lg lg:text-xl">
-              {cmsContent.hero.highlight}
+              {homeCMS.hero.highlight}
             </p>
           </div>
         </div>

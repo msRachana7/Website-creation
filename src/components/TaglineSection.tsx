@@ -1,4 +1,4 @@
-import { cmsContent } from '@/lib/cms';
+import { homeCMS } from '@/cms/home';
 
 const TaglineSection = () => {
   const values = [
@@ -26,7 +26,7 @@ const TaglineSection = () => {
         {/* Main Tagline */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 font-sarabun">
-            {cmsContent.tagline.text}
+            {homeCMS.tagline.text}
           </h2>
         </div>
 

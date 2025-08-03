@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Navigation from '@/components/Navigation';
-import { cmsContent } from '@/lib/cms';
+import { labsCMS } from '@/cms/labs';
 
 // Import generated images
 import crmDashboardImage from '@/assets/crm-abstract-dashboard.jpg';
@@ -23,11 +23,11 @@ const Labs = () => {
               {/* Full Width Content */}
               <div className="space-y-6">
                 <h1 className="text-3xl lg:text-4xl font-bold text-navy-blue font-sarabun">
-                  {cmsContent.labs.hero.title}
+                  {labsCMS.hero.title}
                 </h1>
                 
                 <p className="text-lg text-gray-700 leading-relaxed font-sarabun w-full">
-                  {cmsContent.labs.hero.description}
+                  {labsCMS.hero.description}
                 </p>
                 
               </div>
@@ -42,13 +42,13 @@ const Labs = () => {
           <div className="max-w-6xl mx-auto">
             {/* Title - Left Aligned */}
             <h2 className="text-3xl font-bold text-navy-blue font-sarabun mb-12">
-              {cmsContent.labs.crmLabs.title}
+              {labsCMS.crmLabs.title}
             </h2>
             
             <div className="grid lg:grid-cols-2 gap-12 items-center">
                {/* Left Column - Project List */}
               <div className="space-y-8">
-                {cmsContent.labs.crmLabs.projects.map((project, index) => (
+                {labsCMS.crmLabs.projects.map((project, index) => (
                   <div key={index} className="space-y-3">
                     <h3 className="text-xl font-bold text-mid-purple font-sarabun">
                       {project.name}
@@ -100,10 +100,10 @@ const Labs = () => {
               {/* Right Column - Project List */}
               <div className="space-y-8">
                 <h2 className="text-3xl font-bold text-navy-blue font-sarabun">
-                  {cmsContent.labs.dataLabs.title}
+                  {labsCMS.dataLabs.title}
                 </h2>
                 <div className="mt-12">
-                  {cmsContent.labs.dataLabs.projects.map((project, index) => (
+                  {labsCMS.dataLabs.projects.map((project, index) => (
                     <div key={index} className="space-y-3">
                       <h3 className="text-xl font-bold text-mid-purple font-sarabun">
                         {project.name}

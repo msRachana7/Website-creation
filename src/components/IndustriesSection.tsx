@@ -162,7 +162,7 @@ const IndustriesSection = () => {
             <div className="flex justify-center">
               <Card className="overflow-hidden group hover:shadow-lg transition-all duration-300">
                 <CardContent className="p-0">
-                  <div className="h-64 sm:h-80 lg:h-[440px] w-full max-w-[650px] overflow-hidden">
+                  <div className="h-[440px] w-[650px] overflow-hidden">
                     <img
                       src={images[2].src}
                       alt={images[2].alt}
@@ -190,7 +190,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
                     alt="Databricks" 
-                    className="h-16 w-auto object-contain flex-shrink-0"
+                    className="h-20 w-auto object-contain flex-shrink-0"
                   />
                   <img 
                     src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
@@ -205,13 +205,13 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-12 w-auto object-contain flex-shrink-0"
+                    className="h-10 w-auto object-contain flex-shrink-0"
                   />
                   {/* Duplicate for seamless loop */}
                   <img 
                     src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
                     alt="Databricks" 
-                    className="h-16 w-auto object-contain flex-shrink-0"
+                    className="h-20 w-auto object-contain flex-shrink-0"
                   />
                   <img 
                     src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
@@ -226,7 +226,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-12 w-auto object-contain flex-shrink-0"
+                    className="h-10 w-auto object-contain flex-shrink-0"
                   />
                 </div>
               </div>
