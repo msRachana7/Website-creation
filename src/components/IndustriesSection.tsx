@@ -190,7 +190,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
                     alt="Databricks" 
-                    className="h-20 w-auto object-contain flex-shrink-0"
+                    className="h-24 w-auto object-contain flex-shrink-0"
                   />
                   <img 
                     src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
@@ -205,13 +205,13 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-14 w-auto object-contain flex-shrink-0"
+                    className="h-12 w-auto object-contain flex-shrink-0"
                   />
                   {/* Duplicate for seamless loop */}
                   <img 
                     src="/lovable-uploads/e578b8ed-b87f-4543-a91c-768cd9d9cd9b.png" 
                     alt="Databricks" 
-                    className="h-20 w-auto object-contain flex-shrink-0"
+                    className="h-24 w-auto object-contain flex-shrink-0"
                   />
                   <img 
                     src="/lovable-uploads/0d2e74c1-40bc-40f1-a4bb-c7f204f91eb9.png" 
@@ -226,7 +226,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-14 w-auto object-contain flex-shrink-0"
+                    className="h-12 w-auto object-contain flex-shrink-0"
                   />
                 </div>
               </div>
