@@ -196,27 +196,27 @@ const Navigation = () => {
 
   const isHomePage = location.pathname === '/';
   const navBgClass = isHomePage 
-    ? (scrolled ? 'bg-[#10054C]/95' : 'bg-background/95')
+    ? (scrolled ? 'bg-[#10054C]/95' : 'bg-white/95')
     : 'bg-[#10054C]/95';
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border transition-all duration-500 ease-in-out`}>
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="/" className="cursor-pointer relative">
+            <a href="/" className="cursor-pointer relative -ml-2">
               <img 
                 src="/lovable-uploads/59d382d7-7356-41c6-8cbd-21a086fb6226.png"
                 alt="Alphaleo Logo" 
-                className={`h-12 w-auto transition-all duration-700 ease-in-out ${
+                className={`h-10 w-auto transition-all duration-700 ease-in-out ${
                   isHomePage && !scrolled ? 'opacity-100' : 'opacity-0'
                 }`}
               />
               <img 
                 src="/lovable-uploads/fd28eae5-4b8c-4345-bd0c-13c3c637d107.png"
                 alt="Alphaleo Logo" 
-                className={`h-12 w-auto transition-all duration-700 ease-in-out absolute top-0 left-0 ${
+                className={`h-10 w-auto transition-all duration-700 ease-in-out absolute top-0 left-0 ${
                   isHomePage && !scrolled ? 'opacity-0' : 'opacity-100'
                 }`}
               />
