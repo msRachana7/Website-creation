@@ -205,7 +205,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-10 w-auto object-contain flex-shrink-0"
+                    className="h-16 w-auto object-contain flex-shrink-0 mt-2"
                   />
                   {/* Duplicate for seamless loop */}
                   <img 
@@ -226,7 +226,7 @@ const IndustriesSection = () => {
                   <img 
                     src="/lovable-uploads/4402bb21-60a4-4fce-a5d4-d2fc9bf2bf30.png" 
                     alt="HCL Volt MX" 
-                    className="h-10 w-auto object-contain flex-shrink-0"
+                    className="h-16 w-auto object-contain flex-shrink-0 mt-2"
                   />
                 </div>
               </div>
