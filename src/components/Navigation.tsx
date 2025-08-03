@@ -196,8 +196,8 @@ const Navigation = () => {
 
   const isHomePage = location.pathname === '/';
   const navBgClass = isHomePage 
-    ? (scrolled ? 'bg-purple-600/95' : 'bg-background/95')
-    : 'bg-purple-600/95';
+    ? (scrolled ? 'bg-[#2D1B69]/95' : 'bg-background/95')
+    : 'bg-[#2D1B69]/95';
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 ${navBgClass} backdrop-blur-sm border-b border-border transition-all duration-500 ease-in-out`}>
@@ -207,9 +207,9 @@ const Navigation = () => {
           <div className="flex-shrink-0">
             <a href="/" className="cursor-pointer">
               <img 
-                src={isHomePage && scrolled ? "/lovable-uploads/c269742f-e23f-44be-b7c7-bd0edbee8a73.png" : "/lovable-uploads/39e140cb-c767-4b3d-93e9-5a24f55a22c2.png"}
+                src={isHomePage && !scrolled ? "/lovable-uploads/59d382d7-7356-41c6-8cbd-21a086fb6226.png" : "/lovable-uploads/fd28eae5-4b8c-4345-bd0c-13c3c637d107.png"}
                 alt="Alphaleo Logo" 
-                className="h-8 w-auto transition-all duration-500 ease-in-out"
+                className="h-12 w-auto transition-all duration-500 ease-in-out"
               />
             </a>
           </div>
