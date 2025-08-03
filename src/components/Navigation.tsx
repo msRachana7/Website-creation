@@ -205,20 +205,22 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="/" className="cursor-pointer relative -ml-2">
+            <a href="/" className="cursor-pointer relative -ml-2 flex items-center h-16">
               <img 
                 src="/lovable-uploads/59d382d7-7356-41c6-8cbd-21a086fb6226.png"
                 alt="Alphaleo Logo" 
                 className={`h-10 w-auto transition-all duration-700 ease-in-out ${
                   isHomePage && !scrolled ? 'opacity-100' : 'opacity-0'
                 }`}
+                style={{ backgroundColor: isHomePage && !scrolled ? 'white' : '#10054C' }}
               />
               <img 
                 src="/lovable-uploads/fd28eae5-4b8c-4345-bd0c-13c3c637d107.png"
                 alt="Alphaleo Logo" 
-                className={`h-10 w-auto transition-all duration-700 ease-in-out absolute top-0 left-0 ${
+                className={`h-10 w-auto transition-all duration-700 ease-in-out absolute top-1/2 left-0 transform -translate-y-1/2 ${
                   isHomePage && !scrolled ? 'opacity-0' : 'opacity-100'
                 }`}
+                style={{ backgroundColor: '#10054C' }}
               />
             </a>
           </div>
